@@ -95,23 +95,3 @@ Spotify no tiene API de subida: se le da la URL del feed **una sola vez** (Spoti
 verificación por código al `email` del feed) y después sondea el feed varias veces por hora. El
 diseño completo, incluidas las decisiones sobre contenido generado por IA y cómo se añadirán
 otras plataformas, está en `docs/features/publishing.md` del agregador.
-
-## Agent skills
-
-### Issue tracker
-
-Las issues y specs de este recurso **no viven en este repo**: viven en las GitHub Issues del
-contenedor privado `gverdugo-dev/personal-public-resources`, con la label `resource:podcast-episodes`,
-y se gestionan con la CLI `gh` (cuenta `gverdugo-dev`) pasando siempre
-`-R gverdugo-dev/personal-public-resources`. Las PRs sí son de este repo. Ver
-`docs/agents/issue-tracker.md`.
-
-### Triage labels
-
-Se usan las cinco etiquetas de triaje por defecto, cada una con su nombre canónico: `needs-triage`,
-`needs-info`, `ready-for-agent`, `ready-for-human` y `wontfix`. Ver `docs/agents/triage-labels.md`.
-
-### Domain docs
-
-Single-context: un `CONTEXT.md` y un `docs/adr/` en la raíz del repo, creados solo cuando haga
-falta. Ver `docs/agents/domain.md`.
