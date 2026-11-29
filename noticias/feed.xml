@@ -7,7 +7,7 @@
     <description>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Sat, 28 Nov 2026 03:49:44 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 04:18:20 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Domingo 29 de noviembre: España vota</title>
+      <description>Jornada electoral del 29-N: urnas de 9:00 a 20:00, más de 38,6 millones de electores, más de 1,6 millones de jóvenes que votan por primera vez, los sobres de los 163.355 nacionalizados por la ley de nietos se recogen pero no se cuentan por orden del Supremo, primer avance hacia las 22:30 (no contados MiDNI, los 100.727 agentes, la ayuda de hasta 7.600 euros a los retornados, la jornada de reflexión de los candidatos ni las denuncias por el sondeo de frutas de Vicent Mascarell). Seguimiento del Med Emre: llegada prevista el lunes 30 a Cartagena, el Gobierno de Murcia (López Miras) anuncia el sábado recurso ante el TSJ de Madrid por falta de informe ambiental, Transportes lo defiende como decisión técnica, extracción de 7.000 toneladas en varias semanas; ataque israelí la noche del viernes 27 que mata a dos vigilantes de una clínica de Médicos Sin Fronteras en Ciudad de Gaza (17 muertos de MSF en la Franja, Israel dice que eran de Hamás sin pruebas); detenida una joven de 22 años en Jaca por el puñetazo a la concejala de Vox Marta Moreno, lesión leve según la Policía y denuncia cruzada. Cierre con los 361 grabados paleolíticos de unos 20.000 años hallados por dos profesores de la UNED en el Palmeral de Elche (Maestro de los Ojos Grandes y Maestro de los Ojos de Perdiz). Pendiente: resultados del 29-N, llegada del Med Emre a Cartagena y el recurso de Murcia.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 04:16:07 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-11-29.mp3" length="2792429" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-11-29.mp3</link>
+      <itunes:duration>174</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-11-29.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-11-29.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Sábado 28 de noviembre: los partidos cierran la campaña</title>
       <description>Cierres de campaña del viernes 27 antes del 29-N: Sánchez en la Caja Mágica (unas 12.000 personas, lema todo al rojo), Feijóo en Sevilla pidiendo el voto a votantes de izquierda, Abascal en la plaza de toros de Valencia (unas 14.000 según Vox) y Colau en Villaverde (unas 5.000) (no contados Bono, la mili de Sánchez, el calladita, Begoña Gómez, Almodóvar). IPC adelantado de noviembre: 4,1%, ocho décimas menos por los carburantes; pensiones contributivas +3,5% en 2027 y las más bajas hasta un 14% (no contados subyacente 2,6% ni cifras por pensionista). Seguimiento del Med Emre: remolque boca abajo a Escombreras (Cartagena), llegada prevista el lunes, oposición de López Miras, posible causa en tapas de los tanques de lastre abiertas según la capitana marítima Elena Delgado; Zelenski en la BBC compara llamar amigo a Putin con llamar amigo a Hitler y acusa a EE UU de retrasar los Patriot por Oriente Medio (no contados los nueve niños devueltos por mediación de Melania Trump). Cierre con el primer pingüino saltarrocas norteño nacido por inseminación artificial en el zoo Adventure World (Wakayama, Japón), debut en marzo. Pendiente: resultados del 29-N, llegada del Med Emre a Cartagena.
