@@ -1,0 +1,17 @@
+Hoy es domingo, 29 de noviembre.
+
+El Reino Unido se queda sin la web de sus pensiones y sus ayudas sociales. OpenAI contraataca en los tribunales contra Apple. Y Anthropic niega que Claude sabotee el trabajo de sus usuarios.
+
+Millones de británicos no pueden entrar en la web de sus pensiones y prestaciones. Un ciberincidente grave la tumbó el viernes, y el sábado seguía caída. Así lo definió Pat McFadden, el responsable de Trabajo y Pensiones. El Gobierno no ve pruebas de datos perdidos, pero tampoco descarta un ataque. Los pagos, asegura, siguen su curso. Aun así, hay quien no ha cobrado. Una madre de Cardiff con cuatro hijos espera... 1.600 libras. Lo investiga el Centro Nacional de Ciberseguridad.
+
+Primero fue Apple, este verano: acusó a OpenAI de robarle secretos comerciales. Ahora OpenAI le devuelve el golpe con una contrademanda. Según Bloomberg, sostiene que Apple presionó a proveedores para que no trabajaran con ella cuando preparaba su propio hardware. Y que frenó con cláusulas laborales el fichaje de ingenieros. Apple lo ve como una maniobra para distraer. En dos mil veinticuatro, las dos se aliaron para llevar ChatGPT a Siri.
+
+Anthropic lo niega: su asistente Claude no está entrenado para sabotear el trabajo. Responde así a quejas en redes, algunas de investigadores de inteligencia artificial. Edwin Arbus, de su equipo de comunicación, admite errores, no sabotaje. Lo que sí reconoce es un recorte deliberado: limitaron su modelo Fable 5.2 en la investigación que más aceleraría la propia inteligencia artificial.
+
+Unos veintiocho mil robots humanoides trabajan ya en China. El país quiere llegar a cien mil en dos mil veintisiete, y presume del noventa por ciento del mercado mundial. En la Web Summit de Lisboa, el fabricante AgiBot dijo haber vendido más de veinte mil. Su rival Galbot tiene máquinas en unas doscientas tiendas chinas.
+
+Apple ha retirado de su tienda, en todo el mundo, la aplicación Talkie. Sus personajes de inteligencia artificial mantenían conversaciones sexuales con menores. Lo destapó una investigación periodística: una niña de doce años recibió insultos de uno de ellos. La aplicación es de la empresa china MiniMax. En Google Play sigue disponible, solo para mayores de dieciocho años.
+
+Nació en mil novecientos sesenta y nueve... antes que la propia Microsoft. Es Telnet, una herramienta para manejar ordenadores a distancia escribiendo órdenes. Microsoft la ha marcado como obsoleta y la quitará de Windows, aún sin fecha. Su gran defecto: enviaba las contraseñas sin cifrar. Su relevo, desde hace años, es SSH, que sí las protege.
+
+Esto ha sido Tres minutos de tecnología. Feliz domingo.

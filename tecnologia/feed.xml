@@ -7,7 +7,7 @@
     <description>Lo que se mueve en la tecnología, contado en tres minutos cada mañana: inteligencia artificial, startups y sus rondas, grandes tecnológicas, ciberseguridad y los lanzamientos que importan. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa tecnológica española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Sat, 28 Nov 2026 03:54:29 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 04:23:17 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Lo que se mueve en la tecnología, contado en tres minutos cada mañana: inteligencia artificial, startups y sus rondas, grandes tecnológicas, ciberseguridad y los lanzamientos que importan. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa tecnológica española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Tech News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Domingo 29 de noviembre: un ciberincidente tumba la web de pensiones del Reino Unido</title>
+      <description>Abrió con el ciberincidente que tumbó el viernes 27 la web de pensiones y prestaciones del Reino Unido (Pat McFadden lo calificó de grave; sin pruebas de pérdida de datos, no se descarta ataque; beneficiarios sin cobrar, como una madre de Cardiff que espera 1.600 libras; investiga el Centro Nacional de Ciberseguridad). Siguieron la contrademanda de OpenAI contra Apple (según Bloomberg, presiones a proveedores y cláusulas laborales para frenar fichajes, en respuesta a la demanda de Apple por secretos comerciales), el desmentido de Anthropic, por boca de Edwin Arbus, de que Claude sabotee el trabajo, admitiendo el límite deliberado de Fable 5.2 en investigación de IA, los unos 28.000 robots humanoides trabajando en China (meta de 100.000 en 2027, 90 por ciento del mercado, AgiBot y Galbot en la Web Summit) y la retirada mundial de Talkie, de MiniMax, de la App Store por conversaciones sexuales con menores (sigue en Google Play para mayores de 18). Cierre ligero: Microsoft retirará de Windows Telnet, nacido en 1969.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 04:20:55 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-11-29.mp3" length="3469105" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-11-29.mp3</link>
+      <itunes:duration>217</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-11-29.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-11-29.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Sábado 28 de noviembre: SAP prepara diez mil despidos por la inteligencia artificial</title>
       <description>Abrió con el plan de SAP, adelantado el viernes 27 por Bloomberg y el Financial Times, de suprimir al menos 10.000 empleos (el 9 por ciento de la plantilla) para reorientarse a la IA, sobre todo en producto, ingeniería y ventas, más el incidente de actividad sospechosa en GitHub que admitió esa semana, sin indicios de acceso a datos de clientes. Siguieron la intrusión en Cloud One, la nube de la Fuerza Aérea de EEUU (Reuters: descubierta hace un mes, acceso al plano de control por un fallo de software, más de 200 bases con control de munición, autor y robo desconocidos), los servidores Nvidia Blackwell declarados por dos empresas chinas como garantía de préstamos en un centro de datos de Shanghái ligado a Alice Huang (Bloomberg; uno respaldaba 14 millones de dólares), la venta de eSIM dentro de WhatsApp con Verizon y Jio, sin fecha para España, y la demanda del accionista Richard Paisner que muestra cómo el Gobierno de Trump obtuvo el 10 por ciento de Intel a cambio de liberar 8.900 millones en ayudas. Cierre ligero: Terafab, la fábrica de chips de Tesla y SpaceX en Texas, con más de nueve millones de metros cuadrados como objetivo.
