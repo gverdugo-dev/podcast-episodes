@@ -7,7 +7,7 @@
     <description>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 04:18:20 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 03:53:20 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Lunes 30 de noviembre: Feijóo gana las elecciones</title>
+      <description>Resultados del 29-N con el 98% escrutado: PP 133 escaños, Vox de 33 a 52, la derecha con UPN suma 186 (diez por encima de la absoluta), PSOE 115, Frente Amplio 10, participación cercana al 80% (79,23%, segunda más alta tras 1982), voto exterior en el escrutinio del 4 al 7 de diciembre; Sánchez felicita por teléfono a Feijóo y acepta el resultado "sin sospechas", Abascal no aclara si quiere entrar en el Gobierno e Irene Montero, sin escaño, deja la política institucional (no contados ERC 11, Bildu 7, PNV 3 sin grupo, Adelante Andalucía 4, Meloni, Trump, Colau, Junta Directiva del PP del martes). Seguimiento del Med Emre: la llegada a Cartagena se retrasa al miércoles 2 o jueves 3 (remolque a 1-2 nudos, sin nuevas manchas), López Miras más preocupado y recurso de Murcia ante el TSJ de Madrid pendiente (no contada la zona de exclusión de una milla); Rusia dice haber derribado 1.017 drones ucranianos la noche del 28 al 29, más de 500 hacia Moscú según Sobianin, y Telegram apunta a un impacto en la planta química de Toliatti. Cierre con Illán de Vacas, donde sus cinco vecinos votaron al PP en un colegio en casa del alcalde Javier Bollaín. Pendiente: investidura de Feijóo y pacto con Vox, llegada del Med Emre, escrutinio general.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 03:51:21 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-11-30.mp3" length="2746035" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-11-30.mp3</link>
+      <itunes:duration>172</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-11-30.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-11-30.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Domingo 29 de noviembre: España vota</title>
       <description>Jornada electoral del 29-N: urnas de 9:00 a 20:00, más de 38,6 millones de electores, más de 1,6 millones de jóvenes que votan por primera vez, los sobres de los 163.355 nacionalizados por la ley de nietos se recogen pero no se cuentan por orden del Supremo, primer avance hacia las 22:30 (no contados MiDNI, los 100.727 agentes, la ayuda de hasta 7.600 euros a los retornados, la jornada de reflexión de los candidatos ni las denuncias por el sondeo de frutas de Vicent Mascarell). Seguimiento del Med Emre: llegada prevista el lunes 30 a Cartagena, el Gobierno de Murcia (López Miras) anuncia el sábado recurso ante el TSJ de Madrid por falta de informe ambiental, Transportes lo defiende como decisión técnica, extracción de 7.000 toneladas en varias semanas; ataque israelí la noche del viernes 27 que mata a dos vigilantes de una clínica de Médicos Sin Fronteras en Ciudad de Gaza (17 muertos de MSF en la Franja, Israel dice que eran de Hamás sin pruebas); detenida una joven de 22 años en Jaca por el puñetazo a la concejala de Vox Marta Moreno, lesión leve según la Policía y denuncia cruzada. Cierre con los 361 grabados paleolíticos de unos 20.000 años hallados por dos profesores de la UNED en el Palmeral de Elche (Maestro de los Ojos Grandes y Maestro de los Ojos de Perdiz). Pendiente: resultados del 29-N, llegada del Med Emre a Cartagena y el recurso de Murcia.
