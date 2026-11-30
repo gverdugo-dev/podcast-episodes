@@ -1,0 +1,17 @@
+Hoy es lunes, 30 de noviembre.
+
+Sanitas confirma que unos intrusos se llevaron datos de clientes de su aplicación. OpenAI admite un error que hacía rendir de más sus límites de uso. Y Uber entra en la carrera de los robotaxis en la ciudad de Waymo.
+
+Nombre, apellidos, DNI y la lista de informes médicos. Es lo que unos atacantes leyeron en la aplicación MiSanitas. La aseguradora detectó el martes veinticuatro intentos masivos de entrar en perfiles de clientes. Algunos lo lograron. No se expusieron diagnósticos ni resultados, y no se sabe cuántas personas están afectadas. Sanitas ya avisa por correo a sus clientes. Y advierte de un riesgo ALTO de suplantación y de estafas. Lo ha comunicado a la policía y a la Agencia de Protección de Datos. El consejo: desconfiar de llamadas o mensajes sobre la salud o la póliza.
+
+Si usa ChatGPT, sus límites se agotarán antes. OpenAI reconoce un fallo de facturación: su modelo GPT-6.2 no descontaba de la cuota todo lo que debía. Con la versión Sol, el límite llega hasta un veinticinco por ciento más rápido. Con Astra, la más potente... hasta un cuarenta. La empresa pide disculpas y no cobrará el exceso. A quienes pagan les restablecerá los límites.
+
+En San Francisco, Waymo tiene un rival nuevo. Uber y la empresa Nuro ya prueban en la calle todoterrenos Lucid Gravity sin nadie al volante. Empiezan con un par de decenas; serán cientos cuando abra el servicio comercial, el año que viene. Más cerca, la Comunidad de Madrid prevé llevar viajeros en coches autónomos en el primer trimestre de dos mil veintisiete.
+
+Rockstar confirma que GTA VI va a treinta fotogramas por segundo en todas las consolas, incluida la PS5 Pro. El límite, explica, está en el procesador: tiene que mover el tráfico, los peatones y todo lo que pasa en Vice City. Eso no ha frenado su éxito: treinta y nueve millones de jugadores en sus cuatro primeros días.
+
+¿Lo escribió una persona o una máquina? Con los mensajes políticos en redes, casi nadie lo sabe. Un estudio de la revista científica PNAS lo comprobó con 1.122 personas. Los investigadores les mostraron publicaciones sobre el debate presidencial estadounidense de dos mil veinticuatro. Acertaron el cincuenta y ocho coma seis por ciento de las veces: poco más que el azar.
+
+No hace falta tocar el móvil para que nos distraiga. Un equipo brasileño puso a leer a treinta y seis jóvenes en tres situaciones. El teléfono, lejos; delante y en silencio; o con los avisos activados. Con las notificaciones, más ansiedad y peor comprensión del texto. ¡Y sin mirarlo ni una vez!
+
+Y con esto se despide Tres minutos de tecnología. Buena semana.
