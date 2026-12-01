@@ -7,7 +7,7 @@
     <description>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 03:53:20 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:18:38 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Martes 1 de diciembre: Sánchez deja el PSOE</title>
+      <description>Seguimiento del 29-N: Pedro Sánchez dimite el lunes 30 como secretario general del PSOE, no recoge su escaño por Madrid y deja la Internacional Socialista; una gestora (a aprobar por el comité federal el fin de semana) dirigirá el partido hasta después de las autonómicas y municipales de mayo de 2027, y Salvador Illa descarta sucederle (no contados Rebeca Torró, García-Page, Óscar Puente). Abascal fija como mínimos prioridad nacional, remigración y desregulación, él y Feijóo se emplazan a hablar, el PNV ofrece abstención si Vox no entra en el Gobierno; escrutinio casi cerrado PP 132 y PSOE 116 (corrige los 133/115 del día anterior), Cortes el 23 de diciembre e investidura posible en enero (no contados Junta Directiva del PP de hoy, reducción a 14 ministerios, derogación del decreto de vivienda). La Audiencia Nacional condena a Jordi Pujol Ferrusola a 16 años (ninguna pena supera dos años, 7,1 millones a devolver a Hacienda), descarta la herencia del abuelo Florenci pero no prueba corrupción; un tribunal de apelación de París confirma cinco años a Nicolas Sarkozy por asociación ilícita (financiación libia de Gadafi en 2007), sin ingreso en prisión por recurso al Supremo y sin voto en las presidenciales de 2027 (no contados la cuenta de Jordi Pujol padre en Andorra, Josep Pujol, Suecia con Kristersson). Cierre con Muhammad Zeeshan Ali, primer astronauta profesional de Pakistán y primer extranjero en la Tiangong, de vuelta el domingo por la noche (Namira Salim fue antes como pasajera de pago). Pendiente: comité federal del PSOE, negociación PP-Vox, voto exterior del 4 al 7 de diciembre, constitución de las Cortes el 23.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 04:16:51 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-01.mp3" length="2806639" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-01.mp3</link>
+      <itunes:duration>175</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-01.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-01.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Lunes 30 de noviembre: Feijóo gana las elecciones</title>
       <description>Resultados del 29-N con el 98% escrutado: PP 133 escaños, Vox de 33 a 52, la derecha con UPN suma 186 (diez por encima de la absoluta), PSOE 115, Frente Amplio 10, participación cercana al 80% (79,23%, segunda más alta tras 1982), voto exterior en el escrutinio del 4 al 7 de diciembre; Sánchez felicita por teléfono a Feijóo y acepta el resultado "sin sospechas", Abascal no aclara si quiere entrar en el Gobierno e Irene Montero, sin escaño, deja la política institucional (no contados ERC 11, Bildu 7, PNV 3 sin grupo, Adelante Andalucía 4, Meloni, Trump, Colau, Junta Directiva del PP del martes). Seguimiento del Med Emre: la llegada a Cartagena se retrasa al miércoles 2 o jueves 3 (remolque a 1-2 nudos, sin nuevas manchas), López Miras más preocupado y recurso de Murcia ante el TSJ de Madrid pendiente (no contada la zona de exclusión de una milla); Rusia dice haber derribado 1.017 drones ucranianos la noche del 28 al 29, más de 500 hacia Moscú según Sobianin, y Telegram apunta a un impacto en la planta química de Toliatti. Cierre con Illán de Vacas, donde sus cinco vecinos votaron al PP en un colegio en casa del alcalde Javier Bollaín. Pendiente: investidura de Feijóo y pacto con Vox, llegada del Med Emre, escrutinio general.
