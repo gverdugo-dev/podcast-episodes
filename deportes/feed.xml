@@ -7,7 +7,7 @@
     <description>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 04:02:04 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:27:45 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Sports News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Martes 1 de diciembre: Márquez vuelve a la Ducati un día después de retirarse</title>
+      <description>Marc Márquez, un día después de su última carrera, rueda hoy en el test de Cheste con la nueva Ducati de 850 cc de 2027 (era de menos cilindrada, aerodinámica básica y Pirelli) junto a Pedro Acosta, tras ofrecerse él mismo, mientras Ducati busca sustituto entre Aldeguer y Bulega; arranca el Mundial de piscina corta de Pekín (1-6 de diciembre) con 13 españoles, sin Carles Coll (roturas en el aductor) y con Hugo González en cinco pruebas, segundo del año en 200 espalda, nadando hoy los 200 estilos. Según Sport, Frenkie de Jong estará un mes de baja y se perdería los cinco partidos restantes del Barça en 2026, empezando por el Barça-Atlético de mañana a las 21.30, sin Fermín López (segundo partido de sanción) y con Hancko elogiando la delantera azulgrana; el Espanyol empató 0-0 con el Getafe el lunes gracias a una parada de Fortuño a Mangala en el 96 (cuatro jornadas sin perder ni encajar con Sarabia, una sola victoria en casa) en una jornada sin victorias locales. La sub-17 ganó 4-1 a Uzbekistán (doblete de Tunkara, Rafa Cruz y Trujillano, que comparten liderato de goleadores con seis) y jugará los octavos el jueves ante Irlanda. Cierre: Giannis Antetokounmpo salió desde el banquillo por primera vez tras 728 titularidades y anotó 36 puntos en Cleveland, récord de los Heat para un suplente.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 04:25:46 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-01.mp3" length="3507139" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-01.mp3</link>
+      <itunes:duration>219</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-01.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-01.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Lunes 30 de noviembre: Italia gana la Davis en el dobles y Márquez se despide en el podio</title>
       <description>Italia ganó 2-1 a España la final de la Copa Davis en Bolonia y suma cuatro seguidas (Musetti remontó a Jódar 6-7 6-2 6-1, Alcaraz ganó a Cobolli 6-2 7-6 y Musetti-Vavassori ganaron el dobles 6-2 7-5 a Alcaraz-Granollers, con las tres roturas al saque de Granollers), en el último partido de Ferrer como capitán; Marc Márquez fue segundo en su última carrera de MotoGP en Cheste, con moto y casco dorados, tras Raúl Fernández y por delante de Pedro Acosta, sin su hermano Álex, hospitalizado por un broncoespasmo. El Barça ganó 1-5 en Riazor al Deportivo con triplete de Raphinha (21 goles en 17 partidos), goles de Olmo y Lamine y el de Aubameyang, pero De Jong se lesionó el sóleo y se pierde el Barça-Atlético del miércoles; España de baloncesto ganó 83-74 a Grecia en Santiago (9-0 tras el descanso con triples de Cárdenas y Brizuela, 21 de Toliopoulos), es líder y casi clasificada para el Mundial de Catar, a cerrar en febrero y marzo ante Portugal y Montenegro; Antonelli ganó en Catar su décima carrera, Russell fue segundo a 31 segundos tras recoger fibra de carbono, Verstappen cuarto y subcampeón, Sainz 15.º, y queda Abu Dabi. Cierre: Márquez saludó por teléfono al Rey con un hola, Felipe, qué pasa, y luego pidió perdón.
