@@ -7,7 +7,7 @@
     <description>Lo que se mueve en la tecnología, contado en tres minutos cada mañana: inteligencia artificial, startups y sus rondas, grandes tecnológicas, ciberseguridad y los lanzamientos que importan. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa tecnológica española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 03:58:01 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:23:26 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Lo que se mueve en la tecnología, contado en tres minutos cada mañana: inteligencia artificial, startups y sus rondas, grandes tecnológicas, ciberseguridad y los lanzamientos que importan. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa tecnológica española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Tech News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Martes 1 de diciembre: Anthropic retrasa su próximo modelo de inteligencia artificial para reforzar la seguridad</title>
+      <description>Abrió con el aplazamiento de al menos seis semanas, de noviembre a enero, del entrenamiento del próximo modelo de Anthropic, anunciado el lunes 30 por Dario Amodei (sin incidente detrás, más de cien técnicos a seguridad, petición de una ley con espera de 60 a 90 días antes de usar un modelo avanzado para crear el siguiente; Anthropic se impone 14 días). Siguieron el comité de crisis de 21 criptógrafos (CIRG) ante el rumor de que la IA rompa el cifrado RSA, sin pruebas públicas (solo el 8 por ciento de las entidades consultadas por la Autoridad Bancaria Europea tiene plan de migración), la comparecencia de Jensen Huang el martes 1 a puerta cerrada en la Cámara y el jueves 3 en el Senado por Megaspeed, con el nuevo requisito de Nvidia de verificar la ubicación de sus chips en nubes extranjeras, el lanzamiento de Quick Docs, Quick Sheets y Quick Slides de Amazon (AWS Quick; Docs en pruebas en diciembre, el resto en enero) y la atribución por Andy Burnham del ciberataque a la web de pensiones británica a herramientas de IA (sin robo de datos probado, nuevas solicitudes paradas). Cierre ligero: Apple Music Replay 2026 con historial completo, encabezado por Choosin' Texas de Ella Langley.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 04:21:32 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-01.mp3" length="3395126" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-01.mp3</link>
+      <itunes:duration>212</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-01.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-01.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Lunes 30 de noviembre: Sanitas confirma una fuga de datos de clientes de su aplicación</title>
       <description>Abrió con la fuga de datos de la app MiSanitas, detectada el martes 24 (intentos masivos de acceso; expuestos nombre, apellidos, DNI y listado de informes médicos, sin diagnósticos; número de afectados desconocido; Sanitas avisa de riesgo alto de suplantación y lo comunicó a la policía y a la AEPD). Siguieron el error de facturación de OpenAI con GPT-6.2 (Sol agota límites hasta un 25 por ciento más rápido y Astra hasta un 40; no cobrará el exceso y restablecerá límites a los planes de pago), las pruebas sin conductor de Uber y Nuro con Lucid Gravity en San Francisco (un par de decenas, cientos con el servicio comercial en 2027) más la previsión de la Comunidad de Madrid de transportar viajeros en vehículos autónomos en el primer trimestre de 2027, los 30 FPS de GTA VI en todas las consolas, incluida PS5 Pro, por el límite del procesador (39 millones de jugadores en cuatro días), y el estudio de PNAS con 1.122 participantes que solo distinguieron mensajes políticos de IA el 58,6 por ciento de las veces. Cierre ligero: el estudio brasileño de Scientific Reports con 36 jóvenes en el que las notificaciones del móvil empeoraron la comprensión lectora.

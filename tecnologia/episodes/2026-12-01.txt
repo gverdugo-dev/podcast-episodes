@@ -1,0 +1,17 @@
+Hoy es martes, 1 de diciembre.
+
+Anthropic frena su próxima inteligencia artificial para hacerla más segura. Veintiún criptógrafos se preparan por si alguien rompe el cifrado de internet. Y Jensen Huang se sienta hoy ante el Congreso estadounidense.
+
+Seis semanas de espera, como mínimo. Anthropic, la empresa de Claude, aplaza el entrenamiento de su próximo gran modelo: de noviembre a enero. Lo anunció el lunes su consejero delegado, Dario Amodei. No hubo ningún incidente, asegura: es prevención. Más de cien técnicos pasan a reforzar la seguridad y el control del modelo. Amodei pide también una ley: que un modelo muy avanzado espere de sesenta a noventa días antes de usarse para crear el siguiente. Su empresa, de momento, se impone... catorce días.
+
+¿Y si la inteligencia artificial abriera el candado de internet? Ese candado es el cifrado RSA, que protege la banca, el correo y los pagos. Veintiún criptógrafos han creado un comité de crisis por si ocurre. Corre el rumor de que algún laboratorio lo ha logrado, sin ninguna prueba pública. Y según la Autoridad Bancaria Europea... solo el ocho por ciento de las entidades tiene un plan para cambiar a un cifrado más resistente.
+
+Un día clave para Jensen Huang. El jefe de Nvidia declara hoy, a puerta cerrada, ante la Cámara de Representantes. El jueves lo hará en público, en el Senado. Le preguntarán por Megaspeed, la empresa sospechosa de desviar chips a China. Nvidia movió ficha el lunes: exigirá a sus clientes de nube extranjeros un programa que verifica dónde están sus chips.
+
+Amazon planta cara a Word y a Excel. Presentó el lunes Quick Docs, Quick Sheets y Quick Slides: textos, hojas de cálculo y presentaciones, para competir con Microsoft y Google. Dentro trabajan agentes de inteligencia artificial, con su propio cursor, que editan y comentan junto a las personas. El primero llega en pruebas este mes; los otros dos, en enero.
+
+El ciberataque que tumbó la web de pensiones británica tuvo, probablemente, ayuda de inteligencia artificial. Lo dijo el lunes el primer ministro, Andy Burnham: la rapidez del ataque lo delata. No hay pruebas de robo de datos. Los pagos siguen, pero no se pueden pedir prestaciones nuevas.
+
+Apple Music se adelanta al resumen anual de Spotify. Su Replay de este año estrena el historial completo de cada usuario, desde su primera canción en el servicio. Y la más escuchada del año es... Choosin' Texas, de Ella Langley. ¡Por delante de Drake y de Taylor Swift!
+
+Mañana, más Tres minutos de tecnología. Que pase un buen martes.
