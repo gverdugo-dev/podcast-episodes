@@ -7,7 +7,7 @@
     <description>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 04:18:38 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 04:20:23 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Miércoles 2 de diciembre: más de cien muertos en un cayuco</title>
+      <description>Naufragio de un cayuco salido de Bargny (Senegal) con más de 300 personas, la noche del lunes 30 cerca de Nuadibú (Mauritania): 118 cuerpos recuperados según los guardacostas (balance provisional; fuentes senegalesas hablan de hasta 224), unos 160 supervivientes, y récord de llegadas a Canarias en noviembre (16.789) (no contados Frontex, menores en Canarias, Ceuta). Seguimiento de la negociación PP-Vox: Feijóo replica el martes a Abascal con once prioridades ante la Junta Directiva y dice que el PP aporta el 72% de los diputados del cambio, el PP no ve investidura antes de Reyes; la dirección del PSOE ofrece a Francina Armengol presidir la gestora y aún no ha respondido, Comité Federal el sábado (no contados presupuestos anuales como condición, Patxi López declina, Andueza descarta la abstención, consultas del Rey del 28 al 30 de diciembre, llamada a Zelenski). Ataque ruso del martes con 40 misiles y casi cien drones: al menos cinco muertos en Kiev, metralla en la residencia del embajador británico, Zelenski denuncia falta de defensas y retraso de los Patriot; informe de Sanidad por el Día Mundial del Sida: 3.239 diagnósticos de VIH en 2025, tasa de 9,59 en 2013 a 6,59, el 49,9% tardíos. Cierre con la muerte de Michael Caine el martes a los 93 años y la confidencia de Christopher Nolan. Pendiente: Comité Federal del PSOE, inicio de la negociación PP-Vox, voto exterior del 4 al 7, Día de la Constitución.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 04:18:33 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-02.mp3" length="2880618" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-02.mp3</link>
+      <itunes:duration>180</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-02.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-02.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Martes 1 de diciembre: Sánchez deja el PSOE</title>
       <description>Seguimiento del 29-N: Pedro Sánchez dimite el lunes 30 como secretario general del PSOE, no recoge su escaño por Madrid y deja la Internacional Socialista; una gestora (a aprobar por el comité federal el fin de semana) dirigirá el partido hasta después de las autonómicas y municipales de mayo de 2027, y Salvador Illa descarta sucederle (no contados Rebeca Torró, García-Page, Óscar Puente). Abascal fija como mínimos prioridad nacional, remigración y desregulación, él y Feijóo se emplazan a hablar, el PNV ofrece abstención si Vox no entra en el Gobierno; escrutinio casi cerrado PP 132 y PSOE 116 (corrige los 133/115 del día anterior), Cortes el 23 de diciembre e investidura posible en enero (no contados Junta Directiva del PP de hoy, reducción a 14 ministerios, derogación del decreto de vivienda). La Audiencia Nacional condena a Jordi Pujol Ferrusola a 16 años (ninguna pena supera dos años, 7,1 millones a devolver a Hacienda), descarta la herencia del abuelo Florenci pero no prueba corrupción; un tribunal de apelación de París confirma cinco años a Nicolas Sarkozy por asociación ilícita (financiación libia de Gadafi en 2007), sin ingreso en prisión por recurso al Supremo y sin voto en las presidenciales de 2027 (no contados la cuenta de Jordi Pujol padre en Andorra, Josep Pujol, Suecia con Kristersson). Cierre con Muhammad Zeeshan Ali, primer astronauta profesional de Pakistán y primer extranjero en la Tiangong, de vuelta el domingo por la noche (Namira Salim fue antes como pasajera de pago). Pendiente: comité federal del PSOE, negociación PP-Vox, voto exterior del 4 al 7 de diciembre, constitución de las Cortes el 23.
