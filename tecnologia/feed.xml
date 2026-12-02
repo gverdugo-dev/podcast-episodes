@@ -7,7 +7,7 @@
     <description>Lo que se mueve en la tecnología, contado en tres minutos cada mañana: inteligencia artificial, startups y sus rondas, grandes tecnológicas, ciberseguridad y los lanzamientos que importan. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa tecnológica española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 04:23:26 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 04:25:06 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Lo que se mueve en la tecnología, contado en tres minutos cada mañana: inteligencia artificial, startups y sus rondas, grandes tecnológicas, ciberseguridad y los lanzamientos que importan. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa tecnológica española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Tech News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Miércoles 2 de diciembre: Jensen Huang niega ante el Congreso haber pasado secretos a una presunta espía china</title>
+      <description>Abrió con la comparecencia a puerta cerrada de Jensen Huang el martes 1 ante dos comisiones de la Cámara (negó creer que Alice Huang, exdirectiva de Megaspeed, fuera espía y haberle dado información sensible; el New York Times informó de más de 800 millones de dólares en equipos con chips de Nvidia enviados a Megaspeed en ocho meses; Trump estudia una participación estatal en Nvidia, un 10 por ciento costaría unos 370.000 millones; el jueves 3 declara en público en el Senado). Siguieron los cuatro trabajos teóricos de Anthropic con un algoritmo cuántico contra ML-KEM y ML-DSA (impracticable, no afecta a RSA, el CIRG pide seguir migrando), el ciberataque con IA a Canadá (NEXCOL tres días caído, datos robados según el ministro de Defensa David McGuinty; Andy Burnham: más ataques con IA en noviembre que en los seis meses anteriores), la ronda de 20.000 millones que OpenAI no logra cerrar (de 30.000 a 20.000, valoración de 1,25 billones; pérdidas trimestrales de 13.500 millones frente a 567 de Anthropic) y el compromiso de Meta con la Comisión Europea bajo la DSA (denunciar contenido ilegal en dos clics en vez de 11 a 20, cuatro meses para aplicarlo). Cierre ligero: slopaganda, palabra del año 2026 de Oxford (uso +1.300 por ciento), frente a human de Cambridge.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 04:23:11 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-02.mp3" length="3616226" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-02.mp3</link>
+      <itunes:duration>226</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-02.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-02.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Martes 1 de diciembre: Anthropic retrasa su próximo modelo de inteligencia artificial para reforzar la seguridad</title>
       <description>Abrió con el aplazamiento de al menos seis semanas, de noviembre a enero, del entrenamiento del próximo modelo de Anthropic, anunciado el lunes 30 por Dario Amodei (sin incidente detrás, más de cien técnicos a seguridad, petición de una ley con espera de 60 a 90 días antes de usar un modelo avanzado para crear el siguiente; Anthropic se impone 14 días). Siguieron el comité de crisis de 21 criptógrafos (CIRG) ante el rumor de que la IA rompa el cifrado RSA, sin pruebas públicas (solo el 8 por ciento de las entidades consultadas por la Autoridad Bancaria Europea tiene plan de migración), la comparecencia de Jensen Huang el martes 1 a puerta cerrada en la Cámara y el jueves 3 en el Senado por Megaspeed, con el nuevo requisito de Nvidia de verificar la ubicación de sus chips en nubes extranjeras, el lanzamiento de Quick Docs, Quick Sheets y Quick Slides de Amazon (AWS Quick; Docs en pruebas en diciembre, el resto en enero) y la atribución por Andy Burnham del ciberataque a la web de pensiones británica a herramientas de IA (sin robo de datos probado, nuevas solicitudes paradas). Cierre ligero: Apple Music Replay 2026 con historial completo, encabezado por Choosin' Texas de Ella Langley.

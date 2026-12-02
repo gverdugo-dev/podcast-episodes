@@ -1,0 +1,17 @@
+Hoy es miércoles, 2 de diciembre.
+
+Jensen Huang niega ante el Congreso haber pasado secretos a una presunta espía china. Anthropic aclara su hallazgo sobre el cifrado: es teórico y no rompe nada. Y Canadá confirma que un ciberataque con inteligencia artificial le robó datos.
+
+El jefe de Nvidia declaró el martes ante dos comisiones de la Cámara de Representantes. Dijo que nunca creyó que Alice Huang, exdirectiva de Megaspeed, fuera una espía. Y negó haberle dado información sensible. El New York Times apunta otra cosa: en ocho meses, Megaspeed recibió más de 800 millones de dólares en equipos con sus chips. Donald Trump estudia que el Gobierno entre en el capital de Nvidia. Un diez por ciento costaría... unos 370.000 millones. Mañana, Huang declara en público en el Senado.
+
+Seguimos con el cifrado. Anthropic publicó cuatro trabajos teóricos hechos con un modelo interno de Claude. Describen un algoritmo cuántico contra los nuevos estándares de cifrado, los pensados para resistir a los futuros ordenadores cuánticos. En la práctica no sirve: necesitaría recursos inalcanzables. Tampoco afecta a RSA, el cifrado del rumor. Los veintiún criptógrafos del comité de crisis piden seguir adelante con el cambio a esos estándares.
+
+Datos robados en el Gobierno de Canadá. Los atacantes, ayudados por inteligencia artificial, tumbaron tres días el sistema que tramita permisos para exportar tecnología militar. El ministro de Defensa, David McGuinty, admite que hubo robo y ya avisa a los afectados. Desde Londres, Andy Burnham aporta un dato: noviembre tuvo más ataques asistidos por inteligencia artificial que los seis meses anteriores juntos.
+
+A OpenAI se le resiste el dinero. La empresa de ChatGPT no consigue cerrar una ronda de 20.000 millones de dólares, según el Financial Times. En septiembre buscaba 30.000, y ha rebajado su valoración a un billón y cuarto. Los inversores miran las cuentas de su rival. El último trimestre, OpenAI perdió 13.500 millones; Anthropic, quinientos sesenta y siete.
+
+Once clics, o hasta veinte. Es lo que pedían Facebook e Instagram para denunciar un contenido ilegal. Pronto bastarán... dos. Meta se lo ha prometido a la Comisión Europea, que hace obligatorio el compromiso. Así evita una posible multa por la Ley de Servicios Digitales. Tiene cuatro meses para aplicarlo.
+
+Oxford ya tiene palabra del año: slopaganda. Mezcla slop, el contenido basura de internet, y propaganda. Nombra los mensajes de baja calidad, hechos con inteligencia artificial, que buscan mover emociones y opiniones. Su uso ha crecido un mil trescientos por ciento en un año. El diccionario Cambridge eligió una muy distinta: human. ¡Humano!
+
+Esto ha sido Tres minutos de tecnología. Nos oímos el jueves.
