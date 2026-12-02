@@ -7,7 +7,7 @@
     <description>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 04:27:45 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 04:29:18 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Sports News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Miércoles 2 de diciembre: cuatro equipos de Primera caen en la Copa</title>
+      <description>Segunda ronda de la Copa del Rey con cuatro equipos de Primera eliminados el martes: Antequera 2-0 Levante (el segundo gol, en fuera de juego, sin VAR en esta ronda), Reus 3-1 Racing, Europa elimina al Rayo en los penaltis tras 4-4 y Cartagena remonta un 0-3 al Elche y gana 4-3 en la prórroga con dos penaltis de Ribeiro; Marc Márquez cerró su etapa en MotoGP quinto en el test de Cheste con las 850 cc (58 vueltas), con Quartararo (Honda) el más rápido, Aldeguer segundo y Acosta tercero a 0,128 en su estreno con Ducati. Hoy, Bellingham no jugará en Anoeta (19.00) salvo que Apelación lo perdone tras rechazar Disciplina el recurso del Madrid por su expulsión por simulación ante el Alavés, y a las 21.30 Barça-Atlético (si gana el Barça, el Atlético queda a ocho; si gana el Atlético, a dos); Léon Marchand batió su récord del mundo de 200 estilos en piscina corta en Pekín con 1:46.98 y Hugo González fue décimo y último, con los 200 espalda por delante; Darius Acuff Jr. (Kings, 2-18) anotó 32 ante los Pelicans y suma siete partidos de 30 o más en sus 20 primeros, más que Jordan e Iverson. Cierre: Ricardo Vaz, que se fue llorando de Reus hace ocho años tras la expulsión del club, volvió en 2023 y marcó dos goles al Racing.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 04:27:29 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-02.mp3" length="3406829" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-02.mp3</link>
+      <itunes:duration>213</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-02.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-02.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Martes 1 de diciembre: Márquez vuelve a la Ducati un día después de retirarse</title>
       <description>Marc Márquez, un día después de su última carrera, rueda hoy en el test de Cheste con la nueva Ducati de 850 cc de 2027 (era de menos cilindrada, aerodinámica básica y Pirelli) junto a Pedro Acosta, tras ofrecerse él mismo, mientras Ducati busca sustituto entre Aldeguer y Bulega; arranca el Mundial de piscina corta de Pekín (1-6 de diciembre) con 13 españoles, sin Carles Coll (roturas en el aductor) y con Hugo González en cinco pruebas, segundo del año en 200 espalda, nadando hoy los 200 estilos. Según Sport, Frenkie de Jong estará un mes de baja y se perdería los cinco partidos restantes del Barça en 2026, empezando por el Barça-Atlético de mañana a las 21.30, sin Fermín López (segundo partido de sanción) y con Hancko elogiando la delantera azulgrana; el Espanyol empató 0-0 con el Getafe el lunes gracias a una parada de Fortuño a Mangala en el 96 (cuatro jornadas sin perder ni encajar con Sarabia, una sola victoria en casa) en una jornada sin victorias locales. La sub-17 ganó 4-1 a Uzbekistán (doblete de Tunkara, Rafa Cruz y Trujillano, que comparten liderato de goleadores con seis) y jugará los octavos el jueves ante Irlanda. Cierre: Giannis Antetokounmpo salió desde el banquillo por primera vez tras 728 titularidades y anotó 36 puntos en Cleveland, récord de los Heat para un suplente.
