@@ -1,0 +1,17 @@
+Hoy es jueves, 3 de diciembre.
+
+Jensen Huang admite ante el Congreso que chips de Nvidia llegaron a China de contrabando. Los agentes de ChatGPT aterrizan en España. Y la inteligencia artificial ya monta ciberataques en minutos y por menos de un dólar.
+
+Once horas de preguntas a puerta cerrada, y un giro. El jefe de Nvidia reconoció el martes, bajo juramento, que algunos de sus chips acabaron en China. Y eso pese a las restricciones de exportación. En dos mil veinticinco había negado que hubiera pruebas de ese desvío. No señaló a Megaspeed, la empresa investigada. A muchas preguntas contestó que no recordaba o no sabía, como cuántos chips le vendió. Brian Mast, presidente del comité de Asuntos Exteriores, le acusó de ceguera deliberada. Hoy... Huang declara en público, ante el comité de Banca del Senado.
+
+OpenAI trae a España Dots, sus agentes de inteligencia artificial. Trabajan solos dentro de ChatGPT, aunque la conversación esté cerrada. Pueden vigilar el correo, ordenar el calendario, reclamar un vuelo o hacer la compra. Cada uno tiene su propio ordenador en la nube. El despliegue empezó el miércoles, poco a poco, para mayores de edad con los planes Plus y Pro.
+
+Menos de diez minutos, y ni un dólar. Es lo que le costó a la startup Adronite encadenar cuatro fallos menores de Linux. Usó un modelo ligero de Anthropic. El resultado: una puerta trasera para controlar el equipo a distancia. Los fallos ya están corregidos. El miércoles, Perplexity contó cómo frenó en noviembre un ataque guiado por inteligencia artificial. Buscaba hacerse con su acceso a modelos avanzados.
+
+En España ya ruedan en pruebas más de cien coches autónomos. Lo contó la Dirección General de Tráfico, que ha dado diecisiete autorizaciones. Waymo, la de Google, puede probar hasta sesenta y dos coches en Madrid y alrededores. En Las Vegas van un paso más allá. Desde el miércoles, Uber ofrece allí robotaxis de Motional... sin nadie al volante.
+
+Instagram frena la inteligencia artificial que se hace pasar por real. Las fotos, vídeos y audios realistas sin la etiqueta de contenido creado con inteligencia artificial dejarán de recomendarse. A veces, tampoco se recomendarán los perfiles que los publiquen. Los dibujos animados y los retoques mínimos quedan fuera.
+
+El Cybertruck de Tesla, la camioneta que se vendía tan mal, triunfa de segunda mano. En octubre, los usados tardaron treinta y nueve días en encontrar comprador. La media de las camionetas: sesenta y cinco. Ninguna otra se vendió tan deprisa. Musk anunció en noviembre que dejará de fabricarla. ¡Un final con más tirón que el estreno!
+
+Hasta aquí Tres minutos de tecnología. Buen jueves, y mañana volvemos.
