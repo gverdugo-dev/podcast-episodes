@@ -7,7 +7,7 @@
     <description>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 04:20:23 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:50:20 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Jueves 3 de diciembre: la UCO pide investigar a Sánchez</title>
+      <description>Informe de la UCO conocido el miércoles 2: reúne 22 indicios de un papel relevante de Pedro Sánchez en las cloacas del PSOE (trama de Leire Díez, Santos Cerdán y Javier Pérez Dolset) y pide al juez Santiago Pedraz que lo investigue; Pedraz pregunta a Anticorrupción si va al Supremo por el aforamiento, y Sánchez lo niega todo y dice estar tranquilo (no contados Bolaños, la captura de Signal, las visitas a Moncloa ni Armengol, que aceptó presidir la gestora del PSOE con Rebeca Torró de coordinadora, Comité Federal el sábado). Incendio de madrugada del miércoles en un bajo de Camps Blancs en Sant Boi de Llobregat: cuatro jóvenes de 20 a 26 años muertos, 13 heridos (uno grave), 12 personas dormían allí, los Mossos apuntan a sobrecarga eléctrica (no contado el vínculo con los riders ni los patinetes); paro de noviembre: 11.036 afiliados menos, el paro baja 4.234 (la menor caída en ocho años) hasta 2.418.399, y más de 3,7 millones de cotizantes extranjeros por primera vez; muerte de Warren Buffett el martes a los 96 años, séptima fortuna del mundo, el 99,5% a un fideicomiso benéfico que sus tres hijos gestionarán por unanimidad (no contados Greg Abel ni los homenajes). Cierre con la jota declarada Patrimonio Cultural Inmaterial por la UNESCO el miércoles en Xiamen. Pendiente: Comité Federal del PSOE del sábado, decisión sobre el Supremo, petición de imputar a Aina Calvo por Ceuta, cumbre de la OTAN sobre la propuesta de Polonia.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 03:48:29 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-03.mp3" length="2766515" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-03.mp3</link>
+      <itunes:duration>173</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-03.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-03.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Miércoles 2 de diciembre: más de cien muertos en un cayuco</title>
       <description>Naufragio de un cayuco salido de Bargny (Senegal) con más de 300 personas, la noche del lunes 30 cerca de Nuadibú (Mauritania): 118 cuerpos recuperados según los guardacostas (balance provisional; fuentes senegalesas hablan de hasta 224), unos 160 supervivientes, y récord de llegadas a Canarias en noviembre (16.789) (no contados Frontex, menores en Canarias, Ceuta). Seguimiento de la negociación PP-Vox: Feijóo replica el martes a Abascal con once prioridades ante la Junta Directiva y dice que el PP aporta el 72% de los diputados del cambio, el PP no ve investidura antes de Reyes; la dirección del PSOE ofrece a Francina Armengol presidir la gestora y aún no ha respondido, Comité Federal el sábado (no contados presupuestos anuales como condición, Patxi López declina, Andueza descarta la abstención, consultas del Rey del 28 al 30 de diciembre, llamada a Zelenski). Ataque ruso del martes con 40 misiles y casi cien drones: al menos cinco muertos en Kiev, metralla en la residencia del embajador británico, Zelenski denuncia falta de defensas y retraso de los Patriot; informe de Sanidad por el Día Mundial del Sida: 3.239 diagnósticos de VIH en 2025, tasa de 9,59 en 2013 a 6,59, el 49,9% tardíos. Cierre con la muerte de Michael Caine el martes a los 93 años y la confidencia de Christopher Nolan. Pendiente: Comité Federal del PSOE, inicio de la negociación PP-Vox, voto exterior del 4 al 7, Día de la Constitución.
