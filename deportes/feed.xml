@@ -7,7 +7,7 @@
     <description>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 04:29:18 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:58:41 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Sports News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Jueves 3 de diciembre: el Barça gana al Atlético y lo deja a ocho puntos</title>
+      <description>El Barça ganó 2-1 al Atlético en el Camp Nou el miércoles (penalti de Koke a Lamine que transformó Raphinha, su gol 19 en Liga; Lamine al palo largo tras el descanso; Jonathan David en el 88) y lo deja a ocho puntos; Lamine pidió el cambio en el 60 tocándose el muslo y Flick dijo que estaba cansado, no lesionado. Antes, el Real Madrid ganó 0-4 en Anoeta (Camavinga, Rüdiger, Güler de falta con dos asistencias, Vinicius) con Bellingham en el palco tras confirmar Apelación su expulsión; el Madrid es segundo a seis y la Real Sociedad suma cuatro derrotas seguidas; el grupo inversor de Pau Gasol (Gasol16 Ventures) retiró los 55 millones para la Liga F por la denuncia judicial del Real Madrid (12 de 16 clubes lo habían aprobado en junio). Luka Hoek, de 18 años, nada hoy la final de 100 libres del Mundial de piscina corta de Pekín tras récord de España (45.83, octavo tiempo), en un campeonato con doce récords del mundo en dos días (Pallister en 800 libre); el Casademont Zaragoza ganó 79-84 en Vilna, cerró invicto la primera fase de la Euroliga femenina y suma 15 victorias seguidas (30 de Merritt Hempe), y el Valencia Basket pasa segundo de grupo. Cierre: Oblak lleva 1.788 días sin parar un penalti en Liga (último a Gerard Moreno en enero de 2022, 17 encajados desde entonces), aunque en tandas paró dos al Inter en 2024.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 03:56:44 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-03.mp3" length="3283949" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-03.mp3</link>
+      <itunes:duration>205</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-03.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-03.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Miércoles 2 de diciembre: cuatro equipos de Primera caen en la Copa</title>
       <description>Segunda ronda de la Copa del Rey con cuatro equipos de Primera eliminados el martes: Antequera 2-0 Levante (el segundo gol, en fuera de juego, sin VAR en esta ronda), Reus 3-1 Racing, Europa elimina al Rayo en los penaltis tras 4-4 y Cartagena remonta un 0-3 al Elche y gana 4-3 en la prórroga con dos penaltis de Ribeiro; Marc Márquez cerró su etapa en MotoGP quinto en el test de Cheste con las 850 cc (58 vueltas), con Quartararo (Honda) el más rápido, Aldeguer segundo y Acosta tercero a 0,128 en su estreno con Ducati. Hoy, Bellingham no jugará en Anoeta (19.00) salvo que Apelación lo perdone tras rechazar Disciplina el recurso del Madrid por su expulsión por simulación ante el Alavés, y a las 21.30 Barça-Atlético (si gana el Barça, el Atlético queda a ocho; si gana el Atlético, a dos); Léon Marchand batió su récord del mundo de 200 estilos en piscina corta en Pekín con 1:46.98 y Hugo González fue décimo y último, con los 200 espalda por delante; Darius Acuff Jr. (Kings, 2-18) anotó 32 ante los Pelicans y suma siete partidos de 30 o más en sus 20 primeros, más que Jordan e Iverson. Cierre: Ricardo Vaz, que se fue llorando de Reus hace ocho años tras la expulsión del club, volvió en 2023 y marcó dos goles al Racing.
