@@ -7,7 +7,7 @@
     <description>Lo que se mueve en la tecnología, contado en tres minutos cada mañana: inteligencia artificial, startups y sus rondas, grandes tecnológicas, ciberseguridad y los lanzamientos que importan. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa tecnológica española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 03:54:37 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 04:23:42 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Lo que se mueve en la tecnología, contado en tres minutos cada mañana: inteligencia artificial, startups y sus rondas, grandes tecnológicas, ciberseguridad y los lanzamientos que importan. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa tecnológica española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Tech News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Viernes 4 de diciembre: Estados Unidos y las grandes tecnológicas piden cambiar ya el cifrado de internet</title>
+      <description>Abrió con el aviso de la NSA del miércoles 2 para pasar de inmediato a la criptografía poscuántica, tras hallazgos no detallados revelados por empresas de IA, respaldado en una declaración conjunta por Amazon, Anthropic, Apple, Google, Microsoft, OpenAI, Oracle y Cloudflare (las agencias dicen que no hay amenaza inmediata; Cloudflare adelanta su migración a finales de 2027; Bitcoin cayó más de un 5 por ciento el jueves). Siguieron la comparecencia pública de Jensen Huang el jueves 3 en el comité de Banca del Senado (admitió contrabando de ordenadores con chips de Nvidia a China, lo achacó a fugas en la cadena de suministro, repitió que no creía que Megaspeed desviara chips, choque con Elizabeth Warren, Fleet Intelligence obligatorio para neonubes no estadounidenses), la acusación preliminar de la Comisión Europea a Meta por anuncios fraudulentos en Facebook e Instagram bajo la DSA (multa de hasta el 6 por ciento de la facturación), la fusión que negocian Tesla y SpaceX con anuncio antes de Navidad según CNBC (junta de Tesla el jueves 10) y la inadmisión por el Constitucional del recurso de RootedCON contra los bloqueos de IP de LaLiga y Movistar. Cierre ligero: Westcol, streamer en castellano más visto en noviembre (27,6 millones de horas), sobre todo con Street Fighter 5 y no con GTA 6.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 04:21:42 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-04.mp3" length="3617062" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-04.mp3</link>
+      <itunes:duration>226</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-04.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-04.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Jueves 3 de diciembre: Jensen Huang admite que chips de Nvidia llegaron a China de contrabando</title>
       <description>Abrió con la declaración de Jensen Huang el martes 1 a puerta cerrada ante dos comités de la Cámara (unas once horas): admitió bajo juramento que chips de Nvidia llegaron a China de contrabando, tras negarlo en 2025, sin señalar a Megaspeed; respondió a menudo que no recordaba o no sabía, como cuántos chips vendió a Megaspeed; Brian Mast le acusó de ceguera deliberada; el jueves 3 declara en público ante el comité de Banca del Senado. Siguieron la llegada a España, desde el miércoles 2 y de forma gradual, de Dots, los agentes de OpenAI en ChatGPT (planes Plus y Pro, mayores de 18, ordenador propio en la nube), los ciberataques con IA (Adronite encadenó cuatro fallos de Linux en ksmbd con Claude Haiku 4.5 en menos de diez minutos y por menos de un dólar, ya parcheados; Perplexity detalló cómo frenó en noviembre un ataque autónomo que buscaba su cuenta de Amazon Bedrock), los coches autónomos (la DGT cifra en más de cien los que están en pruebas en España con 17 autorizaciones, Waymo hasta 62 en Madrid; Motional sin conductor en Las Vegas a través de Uber desde el miércoles) y la decisión de Instagram de no recomendar contenido realista de IA sin la etiqueta Creado con IA. Cierre ligero: el Cybertruck usado fue en octubre la camioneta de segunda mano que más rápido se vendió en EEUU (39,1 días frente a 65,5 de media, según iSeeCars).
