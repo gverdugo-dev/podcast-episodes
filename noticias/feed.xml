@@ -7,7 +7,7 @@
     <description>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 03:50:20 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 04:18:22 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Viernes 4 de diciembre: Anticorrupción frena la petición sobre Sánchez</title>
+      <description>Seguimiento del caso Leire: Anticorrupción pide el jueves 3 al juez Santiago Pedraz que declaren como investigados Santos Cerdán, Leire Díez y Javier Pérez Dolset antes de decidir sobre elevar al Supremo la petición de la UCO de investigar a Pedro Sánchez (no basta con sospechas); Vox se querella ante el Supremo contra Sánchez y Félix Bolaños y pide registrar la Moncloa (no contadas las citaciones previstas para enero ni la reunión de Dolset en Moncloa). La jueza María Tardón imputa a Aina Calvo, secretaria de Estado de Seguridad, por la entrada masiva en Ceuta y la cita el miércoles 9, tras la declaración del exdelegado Pérez Triano, aclarando que la imputación es una garantía; Felipe VI llama en Bruselas, ante el Comité Europeo de las Regiones, gravísimo atentado contra las fronteras a lo ocurrido (no contados el respaldo de Marlaska ni la reunión del 29 de julio). Dinamarca (Mette Frederiksen) firma en París con Macron su adhesión a la disuasión avanzada nuclear francesa, sin armas en su suelo; Beatriz Corredor pide volver a su plaza de registradora y prepara su salida de Redeia en los primeros meses de 2027, mandato marcado por el apagón de 2025. Cierre con la fumata negra en la RAE: Inés Fernández-Ordóñez 15 votos, Juan Luis Cebrián 10, segunda votación el 10 de diciembre. Pendiente: declaración de Aina Calvo el 9, votación de la RAE el 10, Comité Federal del PSOE del sábado, constitución de las Cortes el 23.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 04:16:31 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-04.mp3" length="2864318" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-04.mp3</link>
+      <itunes:duration>179</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-04.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-04.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Jueves 3 de diciembre: la UCO pide investigar a Sánchez</title>
       <description>Informe de la UCO conocido el miércoles 2: reúne 22 indicios de un papel relevante de Pedro Sánchez en las cloacas del PSOE (trama de Leire Díez, Santos Cerdán y Javier Pérez Dolset) y pide al juez Santiago Pedraz que lo investigue; Pedraz pregunta a Anticorrupción si va al Supremo por el aforamiento, y Sánchez lo niega todo y dice estar tranquilo (no contados Bolaños, la captura de Signal, las visitas a Moncloa ni Armengol, que aceptó presidir la gestora del PSOE con Rebeca Torró de coordinadora, Comité Federal el sábado). Incendio de madrugada del miércoles en un bajo de Camps Blancs en Sant Boi de Llobregat: cuatro jóvenes de 20 a 26 años muertos, 13 heridos (uno grave), 12 personas dormían allí, los Mossos apuntan a sobrecarga eléctrica (no contado el vínculo con los riders ni los patinetes); paro de noviembre: 11.036 afiliados menos, el paro baja 4.234 (la menor caída en ocho años) hasta 2.418.399, y más de 3,7 millones de cotizantes extranjeros por primera vez; muerte de Warren Buffett el martes a los 96 años, séptima fortuna del mundo, el 99,5% a un fideicomiso benéfico que sus tres hijos gestionarán por unanimidad (no contados Greg Abel ni los homenajes). Cierre con la jota declarada Patrimonio Cultural Inmaterial por la UNESCO el miércoles en Xiamen. Pendiente: Comité Federal del PSOE del sábado, decisión sobre el Supremo, petición de imputar a Aina Calvo por Ceuta, cumbre de la OTAN sobre la propuesta de Polonia.
