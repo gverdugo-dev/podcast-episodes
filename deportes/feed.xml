@@ -7,7 +7,7 @@
     <description>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 03:58:41 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 04:28:13 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Sports News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Viernes 4 de diciembre: el Real Ávila elimina al Getafe y Lamine se pierde lo que queda de año</title>
+      <description>Copa del Rey: el Real Ávila (penúltimo de su grupo de Segunda Federación) eliminó 1-0 al Getafe el jueves con gol de Moha Ndiaye, séptimo equipo de Primera fuera (Getafe 17.º en Liga, a un punto del descenso); Sevilla, Valencia, Osasuna y Málaga pasaron y hoy a las 13.00 es el sorteo de dieciseisavos, con Madrid, Barça, Atlético y Real Sociedad y tres de ellos visitando a Arosa, Ávila o Reus. Lamine Yamal tiene una pequeña rotura en el bíceps femoral derecho (cuatro semanas, cinco partidos: Celta el sábado, Manchester City el martes en Champions, Málaga, Real Sociedad y Copa), pese a que Flick habló de cansancio; el Real Madrid ganó 89-77 el clásico de Euroliga (llegó a +21, Luwawu-Cabarrot 17 con cinco triples, Feliz 16, Llull en su clásico 125) y el Barça de Sekulic suma cinco derrotas seguidas; Luca Hoek fue séptimo en la final de 100 libres del Mundial de piscina corta de Pekín con récord de España (45.70), a seis centésimas del récord mundial júnior de Popovici (ganó Kornev); San Sebastián, por boca de Jon Insausti, renunció a ser sede del Mundial 2030 (más de 36 millones sin garantía, exención fiscal de la FIFA, restricciones en Amara), y la FIFA visita Valencia el lunes 7 y Vigo el martes 8. Cierre: Irene Ciércoles, de 16 años, nada hoy la final de 50 espalda tras batir dos veces el récord de España (26.02) y supo que la piscina de Andorra (Teruel) llevará su nombre.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 04:26:15 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-04.mp3" length="3388021" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-04.mp3</link>
+      <itunes:duration>212</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-04.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-04.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Jueves 3 de diciembre: el Barça gana al Atlético y lo deja a ocho puntos</title>
       <description>El Barça ganó 2-1 al Atlético en el Camp Nou el miércoles (penalti de Koke a Lamine que transformó Raphinha, su gol 19 en Liga; Lamine al palo largo tras el descanso; Jonathan David en el 88) y lo deja a ocho puntos; Lamine pidió el cambio en el 60 tocándose el muslo y Flick dijo que estaba cansado, no lesionado. Antes, el Real Madrid ganó 0-4 en Anoeta (Camavinga, Rüdiger, Güler de falta con dos asistencias, Vinicius) con Bellingham en el palco tras confirmar Apelación su expulsión; el Madrid es segundo a seis y la Real Sociedad suma cuatro derrotas seguidas; el grupo inversor de Pau Gasol (Gasol16 Ventures) retiró los 55 millones para la Liga F por la denuncia judicial del Real Madrid (12 de 16 clubes lo habían aprobado en junio). Luka Hoek, de 18 años, nada hoy la final de 100 libres del Mundial de piscina corta de Pekín tras récord de España (45.83, octavo tiempo), en un campeonato con doce récords del mundo en dos días (Pallister en 800 libre); el Casademont Zaragoza ganó 79-84 en Vilna, cerró invicto la primera fase de la Euroliga femenina y suma 15 victorias seguidas (30 de Merritt Hempe), y el Valencia Basket pasa segundo de grupo. Cierre: Oblak lleva 1.788 días sin parar un penalti en Liga (último a Gerard Moreno en enero de 2022, 17 encajados desde entonces), aunque en tandas paró dos al Inter en 2024.
