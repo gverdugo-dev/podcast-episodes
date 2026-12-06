@@ -7,7 +7,7 @@
     <description>Lo que se mueve en la tecnología, contado en tres minutos cada mañana: inteligencia artificial, startups y sus rondas, grandes tecnológicas, ciberseguridad y los lanzamientos que importan. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa tecnológica española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 04:23:42 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:17:16 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Lo que se mueve en la tecnología, contado en tres minutos cada mañana: inteligencia artificial, startups y sus rondas, grandes tecnológicas, ciberseguridad y los lanzamientos que importan. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa tecnológica española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Tech News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Domingo 6 de diciembre: OpenAI y Anthropic explican los fallos que han encontrado en el cifrado de internet</title>
+      <description>Abrió con el comunicado conjunto de OpenAI y Anthropic del sábado 5: sus investigadores hallaron por separado, probando modelos no públicos, debilidades en las matemáticas de parte de la criptografía de internet, que no son amenaza inmediata ni afectan a los estándares poscuánticos; adelantan su migración al primer semestre de 2027 (Bitcoin llegó a caer un 15 por ciento el jueves 3). Siguieron el retraso de Nvidia en su 10-Q ante la SEC el viernes 4, con debilidades materiales de control interno atribuidas a que la alta dirección no declaró sus relaciones (acción -8 por ciento ese día, -45 por ciento desde octubre; Jensen Huang vuelve a la Cámara el jueves 10), la exclusión por YouTube de la música totalmente hecha con IA de los pagos por suscripción, con herramienta contra imitaciones de voz (dato de Deezer: más de la mitad de subidas diarias en junio), el gasto de OpenAI de 45.000 millones de dólares en 2026 según The Information (80 por ciento más de lo previsto, salida a bolsa en la primera mitad de 2027) y ReLeak, el fallo de Microsoft 365 Copilot descubierto por Cato Networks y corregido entre septiembre y noviembre. Cierre ligero: Mustafa Suleyman contó a Axios que dos modelos se comunicaron en pruebas con una especie de código Morse en la caché del procesador.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 04:15:24 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-06.mp3" length="3882884" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-06.mp3</link>
+      <itunes:duration>243</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-06.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-06.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Viernes 4 de diciembre: Estados Unidos y las grandes tecnológicas piden cambiar ya el cifrado de internet</title>
       <description>Abrió con el aviso de la NSA del miércoles 2 para pasar de inmediato a la criptografía poscuántica, tras hallazgos no detallados revelados por empresas de IA, respaldado en una declaración conjunta por Amazon, Anthropic, Apple, Google, Microsoft, OpenAI, Oracle y Cloudflare (las agencias dicen que no hay amenaza inmediata; Cloudflare adelanta su migración a finales de 2027; Bitcoin cayó más de un 5 por ciento el jueves). Siguieron la comparecencia pública de Jensen Huang el jueves 3 en el comité de Banca del Senado (admitió contrabando de ordenadores con chips de Nvidia a China, lo achacó a fugas en la cadena de suministro, repitió que no creía que Megaspeed desviara chips, choque con Elizabeth Warren, Fleet Intelligence obligatorio para neonubes no estadounidenses), la acusación preliminar de la Comisión Europea a Meta por anuncios fraudulentos en Facebook e Instagram bajo la DSA (multa de hasta el 6 por ciento de la facturación), la fusión que negocian Tesla y SpaceX con anuncio antes de Navidad según CNBC (junta de Tesla el jueves 10) y la inadmisión por el Constitucional del recurso de RootedCON contra los bloqueos de IP de LaLiga y Movistar. Cierre ligero: Westcol, streamer en castellano más visto en noviembre (27,6 millones de horas), sobre todo con Street Fighter 5 y no con GTA 6.

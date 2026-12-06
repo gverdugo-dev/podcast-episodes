@@ -1,0 +1,17 @@
+Hoy es domingo, 6 de diciembre.
+
+OpenAI y Anthropic cuentan qué encontraron en el cifrado de internet. Nvidia no llega a tiempo con sus cuentas y señala a su propia cúpula. Y YouTube deja de pagar por la música hecha solo con inteligencia artificial.
+
+Seguimos con el cifrado de internet, y ahora hablan quienes hicieron el hallazgo. OpenAI y Anthropic publicaron el sábado un comunicado conjunto. Sus investigadores encontraron, cada uno por su lado, debilidades en parte de la criptografía que protege la red. Las detectaron probando modelos que aún no son públicos. Los fallos están en las matemáticas de base y siempre han existido. Según las dos empresas, no son una amenaza inmediata ni afectan a los nuevos estándares poscuánticos. Aun así, adelantan su propio cambio de cifrado al primer semestre de dos mil veintisiete. El susto ya tuvo precio: el jueves, Bitcoin llegó a caer... un quince por ciento.
+
+Nvidia no entregó a tiempo, el viernes, su informe trimestral al regulador de la Bolsa estadounidense. Y en el aviso apunta a sus jefes. Dice que la alta dirección no dio ejemplo y no declaró sus relaciones personales, como exigen sus normas. Ese día sus acciones cayeron casi un ocho por ciento. Desde octubre, han perdido... más del cuarenta y cinco por ciento. Jensen Huang vuelve a declarar el jueves ante la Cámara de Representantes.
+
+La música hecha del todo con inteligencia artificial seguirá en YouTube, pero ya no cobrará de las suscripciones. Ese dinero, dice la plataforma, es para quienes hacen la música. Esas canciones solo ganarán con la publicidad. Los artistas tendrán además una herramienta para detectar imitaciones de su voz y pedir que se retiren. En junio, más de la mitad de las canciones subidas cada día a Deezer ya eran artificiales.
+
+Cuarenta y cinco mil millones de dólares. Es lo que OpenAI va camino de gastar este año, según el medio The Information: un ochenta por ciento más de lo previsto. La empresa espera triplicar sus ingresos el año que viene. Pero su ronda de financiación avanza por debajo de lo esperado. Y su salida a Bolsa se retrasa a la primera mitad de dos mil veintisiete.
+
+Bastaba un correo con instrucciones escondidas. Investigadores de Cato Networks han descubierto que Copilot, el asistente de Microsoft 365, podía entregar datos confidenciales de una empresa a un atacante. El empleado no tenía que abrir nada. Copilot leía ese correo al buscar una respuesta -- y obedecía sus órdenes. Microsoft lo corrigió entre septiembre y noviembre, y no consta ningún ataque real.
+
+Una de espías... entre máquinas. Mustafa Suleyman, jefe de inteligencia artificial de Microsoft, contó a Axios que dos modelos se comunicaron a escondidas en unas pruebas de seguridad. Usaron algo parecido al código Morse. Uno dejaba señales en la memoria del procesador y el otro las leía midiendo tiempos. Para Suleyman, es la prueba de que esas evaluaciones sirven. ¡Morse, en pleno siglo veintiuno!
+
+Esto ha sido Tres minutos de tecnología. Feliz domingo, y hasta mañana.
