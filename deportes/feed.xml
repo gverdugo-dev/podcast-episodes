@@ -7,7 +7,7 @@
     <description>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 04:28:13 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:21:32 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Sports News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Domingo 6 de diciembre: el Barça golea al Celta y Raphinha llega a cien goles</title>
+      <description>El Barça ganó 4-1 al Celta el sábado (Gavi, su primer gol oficial en un año y ocho meses; Anthony Gordon; doblete de Raphinha desde el banquillo, que llega a 100 goles con el club y 21 en Liga) y suma 45 puntos, con el Real Madrid (a nueve) en San Mamés y el Atlético ante el Betis hoy; el Manchester United ganó 3-1 al Coventry (doblete de Cunha y Bruno Fernandes, primera victoria de Pochettino, sigue en descenso) tras un retraso de 95 minutos porque un centenar de aficionados bloqueó al equipo en Carrington contra los dueños del club; Isack Hadjar (Red Bull, 22 años) logró su primera pole en Abu Dabi por 0,117 sobre Antonelli, Verstappen cuarto, Sainz 15.º y Alonso 19.º, carrera hoy a las 14.00. En el Mundial de piscina corta de Pekín, Marchand batió el récord del mundo de 400 estilos (3:52.23, su cuarto del campeonato) y Luca Hoek hizo récord del mundo júnior de 50 libres (20.51) y nada hoy la final; Adesanya perdió por decisión unánime ante Kopylov en Riad, su quinta derrota seguida. Cierre: David Goffin, ex número siete y retirado en octubre, corrió su primer maratón en Florencia en 3:15:22, 38 días después, casi clavando su objetivo.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 04:19:48 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-06.mp3" length="3401395" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-06.mp3</link>
+      <itunes:duration>212</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-06.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-06.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Viernes 4 de diciembre: el Real Ávila elimina al Getafe y Lamine se pierde lo que queda de año</title>
       <description>Copa del Rey: el Real Ávila (penúltimo de su grupo de Segunda Federación) eliminó 1-0 al Getafe el jueves con gol de Moha Ndiaye, séptimo equipo de Primera fuera (Getafe 17.º en Liga, a un punto del descenso); Sevilla, Valencia, Osasuna y Málaga pasaron y hoy a las 13.00 es el sorteo de dieciseisavos, con Madrid, Barça, Atlético y Real Sociedad y tres de ellos visitando a Arosa, Ávila o Reus. Lamine Yamal tiene una pequeña rotura en el bíceps femoral derecho (cuatro semanas, cinco partidos: Celta el sábado, Manchester City el martes en Champions, Málaga, Real Sociedad y Copa), pese a que Flick habló de cansancio; el Real Madrid ganó 89-77 el clásico de Euroliga (llegó a +21, Luwawu-Cabarrot 17 con cinco triples, Feliz 16, Llull en su clásico 125) y el Barça de Sekulic suma cinco derrotas seguidas; Luca Hoek fue séptimo en la final de 100 libres del Mundial de piscina corta de Pekín con récord de España (45.70), a seis centésimas del récord mundial júnior de Popovici (ganó Kornev); San Sebastián, por boca de Jon Insausti, renunció a ser sede del Mundial 2030 (más de 36 millones sin garantía, exención fiscal de la FIFA, restricciones en Amara), y la FIFA visita Valencia el lunes 7 y Vigo el martes 8. Cierre: Irene Ciércoles, de 16 años, nada hoy la final de 50 espalda tras batir dos veces el récord de España (26.02) y supo que la piscina de Andorra (Teruel) llevará su nombre.
