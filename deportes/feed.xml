@@ -7,7 +7,7 @@
     <description>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Sun, 06 Dec 2026 04:21:32 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 03:55:43 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Sports News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Lunes 7 de diciembre: el Madrid empata en San Mamés y se queda a ocho puntos</title>
+      <description>El Real Madrid empató 1-1 en San Mamés con diez desde el minuto 32 (roja a Tchouaméni tras VAR; Laporte de córner, Huijsen) y queda a ocho puntos del Barça, con Mourinho aceptando la roja pero criticando al arbitraje; el Betis ganó 5-6 al Atlético en el Metropolitano (único precedente en Primera en 1951-52): 2-0 de Pubill y Giuliano, 2-4 con Isco, Abde, Cucho y Deossa, 5-4 con Baena, David y penalti repetido de Grimaldo, y Parrott (86) y Abde (99); el Atlético queda a once del líder. Verstappen ganó el GP de Abu Dabi remontando de quinto a primero en las últimas veinte vueltas (pasó a Piastri a dos del final), victoria 76, dedicada a su tío Johan Geenen y en su última carrera con Lambiase, que se va a McLaren; Antonelli tercero y Sainz 14.º. Sorteo de la clasificación para la Eurocopa 2028: si España gana a Francia en cuartos de la Nations (marzo), irá con Polonia, Chequia e Islas Feroe; si pierde, con Irlanda, Macedonia del Norte y Armenia; empieza en septiembre de 2027. Maratón de Valencia sin récord por la lluvia: Tesfaye Deriba (2h03:11) y Agnes Ngetich (2h15:31, debut), Laura Luengo novena con 2h22:10 y mínima olímpica para Los Ángeles 2028. Cierre: Juan Roig mantiene el millón por el récord y prometió a Ngetich un 3% más de intereses si vuelve en 2027.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 03:53:53 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-07.mp3" length="3432324" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-07.mp3</link>
+      <itunes:duration>214</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-07.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-07.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Domingo 6 de diciembre: el Barça golea al Celta y Raphinha llega a cien goles</title>
       <description>El Barça ganó 4-1 al Celta el sábado (Gavi, su primer gol oficial en un año y ocho meses; Anthony Gordon; doblete de Raphinha desde el banquillo, que llega a 100 goles con el club y 21 en Liga) y suma 45 puntos, con el Real Madrid (a nueve) en San Mamés y el Atlético ante el Betis hoy; el Manchester United ganó 3-1 al Coventry (doblete de Cunha y Bruno Fernandes, primera victoria de Pochettino, sigue en descenso) tras un retraso de 95 minutos porque un centenar de aficionados bloqueó al equipo en Carrington contra los dueños del club; Isack Hadjar (Red Bull, 22 años) logró su primera pole en Abu Dabi por 0,117 sobre Antonelli, Verstappen cuarto, Sainz 15.º y Alonso 19.º, carrera hoy a las 14.00. En el Mundial de piscina corta de Pekín, Marchand batió el récord del mundo de 400 estilos (3:52.23, su cuarto del campeonato) y Luca Hoek hizo récord del mundo júnior de 50 libres (20.51) y nada hoy la final; Adesanya perdió por decisión unánime ante Kopylov en Riad, su quinta derrota seguida. Cierre: David Goffin, ex número siete y retirado en octubre, corrió su primer maratón en Florencia en 3:15:22, 38 días después, casi clavando su objetivo.
