@@ -7,7 +7,7 @@
     <description>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Sun, 06 Dec 2026 04:12:44 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 03:48:04 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Lunes 7 de diciembre: Sánchez y Feijóo se citan</title>
+      <description>Día de la Constitución del domingo 6: primer encuentro de Pedro Sánchez y Alberto Núñez Feijóo desde las elecciones (nos vemos uno de estos días / cuando quieras), Feijóo llega tarde por la niebla en A Coruña, Sánchez promete un traspaso de poderes ejemplar y Feijóo cuenta con la investidura a partir del 6 de enero y con un acuerdo con Vox antes de Nochebuena (no contados Abascal ausente con Ignacio Hoces en su lugar, el discurso de Armengol felicitando a la nueva mayoría, Ayuso adelantando a Sánchez en el micrófono, Illa, Le Pen en Atreju ni Burnham). Gadi Eisenkot comunica a Isaac Herzog que tiene un Gobierno en minoría para relevar a Netanyahu (47 de 120 diputados más apoyo externo de Ra'am y la Lista Conjunta), con voto en la Knéset en siete días (no contados Judaísmo Unido de la Torá, Bennett, Lapid ni el comunicado del Likud); detenido el domingo de madrugada Sito Miñanco (71 años) con una decena de personas entre Cambados y A Guarda, entre cinco y seis toneladas de cocaína, estaba libre recurriendo su condena de 17 años de la operación Mito; seguimiento de Gran Canaria: un pesquero halla con vida frente a Veneguera a uno de los siete migrantes, Salvamento Marítimo recupera dos cuerpos y avista un tercero, la búsqueda sigue. Cierre con el estudio de Alison Cooley (Universidad de Warwick) que reconstruye con 66 agujeros la inscripción perdida del Coliseo atribuyendo a Domiciano la terminación de la arena. Pendiente: voto de la Knéset, negociación PP-Vox, reunión de la gestora del PSOE y declaración de Aina Calvo el miércoles 9, votación de la RAE el 10, avioneta portuguesa caída frente a Oia.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 03:46:18 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-07.mp3" length="2854705" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-07.mp3</link>
+      <itunes:duration>178</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-07.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-07.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Domingo 6 de diciembre: el PSOE estrena gestora</title>
       <description>Comité Federal del PSOE del sábado 5: aprueba por unanimidad una gestora de 22 miembros presidida por Francina Armengol, que promete oposición de pie en pared a PP y Vox; la fecha del congreso que elegirá al sucesor de Pedro Sánchez queda fuera del orden del día y la gestora se reúne el miércoles 9; el voto CERA da al PSOE un escaño más en A Coruña a costa del BNG (117) (no contados Ana Alvite, Page como luz y faro, Abascal y la ley de nietos). Siete migrantes desaparecidos tras lanzarse al agua desde una neumática para llegar a nado a Gran Canaria (búsqueda de Salvamento Marítimo con el Helimer 201) y 523 rescatados el sábado en nueve embarcaciones, la mayoría en El Hierro; Estados Unidos fusila el sábado en Fort Hood a Nidal Hasan (13 muertos en 2009), con 14 soldados voluntarios y cuatro balas reales, primera ejecución militar desde 1961, tras rechazar el Supremo su último recurso (no contados Hegseth y la retransmisión cancelada); grupos chavistas atacan con palos y piedras la caravana de María Corina Machado camino de Guanare, sin heridos, con Edmundo González Urrutia en la misa. Cierre con el excontratista de la NASA que intentó vender por 2.000 dólares en Facebook Marketplace una rueda del rover VIPER valorada en más de 40.000, culpable y con hasta diez años de prisión (sentencia el 25 de febrero). Pendiente: reunión de la gestora el miércoles, calendario del congreso antes de Navidad, declaración de Aina Calvo el 9, votación de la RAE el 10, extracción del gasóleo del Med Emre.
