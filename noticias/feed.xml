@@ -7,7 +7,7 @@
     <description>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 03:48:04 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 03:44:29 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Martes 8 de diciembre: Irán ataca petroleros en Ormuz</title>
+      <description>Abrió con los ataques a petroleros en Ormuz y la afirmación iraní de haber capturado un dron naval estadounidense; siguieron la amenaza de Trump de retirar tropas si el Congreso no aprueba la financiación antes del viernes, el respaldo del Parlamento Europeo a Pablo Hernández de Cos para el BCE (41 votos a favor en comisión) y la impugnación de PP y Vox ante la Junta Electoral Central del resultado de Melilla. Cierre ligero: el agujero de ozono antártico de 2026, tercero en extensión desde 1979 y poco profundo, según Copernicus.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 03:43:03 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-08.mp3" length="2564641" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-08.mp3</link>
+      <itunes:duration>142</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-08.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-08.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Lunes 7 de diciembre: Sánchez y Feijóo se citan</title>
       <description>Día de la Constitución del domingo 6: primer encuentro de Pedro Sánchez y Alberto Núñez Feijóo desde las elecciones (nos vemos uno de estos días / cuando quieras), Feijóo llega tarde por la niebla en A Coruña, Sánchez promete un traspaso de poderes ejemplar y Feijóo cuenta con la investidura a partir del 6 de enero y con un acuerdo con Vox antes de Nochebuena (no contados Abascal ausente con Ignacio Hoces en su lugar, el discurso de Armengol felicitando a la nueva mayoría, Ayuso adelantando a Sánchez en el micrófono, Illa, Le Pen en Atreju ni Burnham). Gadi Eisenkot comunica a Isaac Herzog que tiene un Gobierno en minoría para relevar a Netanyahu (47 de 120 diputados más apoyo externo de Ra'am y la Lista Conjunta), con voto en la Knéset en siete días (no contados Judaísmo Unido de la Torá, Bennett, Lapid ni el comunicado del Likud); detenido el domingo de madrugada Sito Miñanco (71 años) con una decena de personas entre Cambados y A Guarda, entre cinco y seis toneladas de cocaína, estaba libre recurriendo su condena de 17 años de la operación Mito; seguimiento de Gran Canaria: un pesquero halla con vida frente a Veneguera a uno de los siete migrantes, Salvamento Marítimo recupera dos cuerpos y avista un tercero, la búsqueda sigue. Cierre con el estudio de Alison Cooley (Universidad de Warwick) que reconstruye con 66 agujeros la inscripción perdida del Coliseo atribuyendo a Domiciano la terminación de la arena. Pendiente: voto de la Knéset, negociación PP-Vox, reunión de la gestora del PSOE y declaración de Aina Calvo el miércoles 9, votación de la RAE el 10, avioneta portuguesa caída frente a Oia.
