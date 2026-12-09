@@ -7,7 +7,7 @@
     <description>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 03:44:34 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:44:34 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Miércoles 9 de diciembre: prisión sin fianza para Sito Miñanco</title>
+      <description>Sito Miñanco ingresa en prisión sin fianza por la cocaína de A Guarda, con más de cinco mil kilos intervenidos. Ulrich Siegmund, de AfD, es elegido primer ministro de Sajonia-Anhalt. Lecornu aprueba por decreto el presupuesto de la Seguridad Social y las mociones de censura se votarán el viernes. Cierre: las primeras imágenes del telescopio Roman de la NASA.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 03:43:11 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-09.mp3" length="2295057" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-09.mp3</link>
+      <itunes:duration>143</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-09.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-09.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Martes 8 de diciembre: Marlaska se va al Supremo</title>
       <description>Marlaska renuncia a su escaño de diputado por Madrid y se adscribe al Tribunal Supremo durante dos años, y el PP publica sus 93 exigencias para el traspaso de poderes. Ulrich Siegmund (AfD) se somete a votación en Sajonia-Anhalt, Eisenkot avanza hacia la investidura en Israel con la votación de confianza en marcha, y en Valencia José Vicente Ribas murió apuñalado al intentar retener a tres agresores. Cierre con la ayuda de la Comunidad de Madrid de 1.800 euros por hijo en partos múltiples.
