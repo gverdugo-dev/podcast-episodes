@@ -7,7 +7,7 @@
     <description>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 03:55:43 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:48:28 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Sports News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Miércoles 9 de diciembre: el Barça tumba al City y Valera suena en el Atlético</title>
+      <description>El Barça vence 2-1 al Manchester City y empata con el Real Madrid en cabeza de la Liga de Campeones. Mourinho deja a Mbappé en manos de los médicos antes del Arsenal. Germán Valera, del Elche, está en la agenda del Atlético y la Real Sociedad. Cierre: Sindarov lidera el Mundial de ajedrez 7-5 el día de su 21 cumpleaños.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 03:47:10 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-09.mp3" length="2200599" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-09.mp3</link>
+      <itunes:duration>137</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-09.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-09.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Lunes 7 de diciembre: el Madrid empata en San Mamés y se queda a ocho puntos</title>
       <description>El Real Madrid empató 1-1 en San Mamés con diez desde el minuto 32 (roja a Tchouaméni tras VAR; Laporte de córner, Huijsen) y queda a ocho puntos del Barça, con Mourinho aceptando la roja pero criticando al arbitraje; el Betis ganó 5-6 al Atlético en el Metropolitano (único precedente en Primera en 1951-52): 2-0 de Pubill y Giuliano, 2-4 con Isco, Abde, Cucho y Deossa, 5-4 con Baena, David y penalti repetido de Grimaldo, y Parrott (86) y Abde (99); el Atlético queda a once del líder. Verstappen ganó el GP de Abu Dabi remontando de quinto a primero en las últimas veinte vueltas (pasó a Piastri a dos del final), victoria 76, dedicada a su tío Johan Geenen y en su última carrera con Lambiase, que se va a McLaren; Antonelli tercero y Sainz 14.º. Sorteo de la clasificación para la Eurocopa 2028: si España gana a Francia en cuartos de la Nations (marzo), irá con Polonia, Chequia e Islas Feroe; si pierde, con Irlanda, Macedonia del Norte y Armenia; empieza en septiembre de 2027. Maratón de Valencia sin récord por la lluvia: Tesfaye Deriba (2h03:11) y Agnes Ngetich (2h15:31, debut), Laura Luengo novena con 2h22:10 y mínima olímpica para Los Ángeles 2028. Cierre: Juan Roig mantiene el millón por el récord y prometió a Ngetich un 3% más de intereses si vuelve en 2027.
