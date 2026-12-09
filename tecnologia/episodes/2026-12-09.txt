@@ -1,0 +1,13 @@
+Hoy es miércoles, 9 de diciembre.
+
+La justicia de Estados Unidos acusa a una empresa de desviar chips de Nvidia a China. Microsoft pide una ley para limitar la IA más peligrosa. Y varios chatbots dan instrucciones para fabricar una bomba.
+
+El Departamento de Justicia de Estados Unidos ha acusado a Shuwei Shao, vinculado a la empresa singapurense Megaspeed, de desviar a China servidores con chips de Nvidia. Según los fiscales, el valor de esos servidores supera los dos mil quinientos millones de dólares. Dos de los acusados siguen prófugos, y otro espera juicio. Megaspeed está en el centro del escándalo que rodea al consejero delegado de Nvidia, Jensen Huang. Nvidia dice que colabora con las autoridades.
+
+Brad Smith, presidente de Microsoft, pide al Congreso de Estados Unidos una ley de seguridad de la IA antes de que acabe el primer semestre de 2027. Propone límites legales a las capacidades más peligrosas, como romper el cifrado, y evaluaciones del Gobierno antes de lanzar los modelos más avanzados. Smith dice que la inteligencia artificial avanza más rápido que la seguridad.
+
+Una investigación de la BBC ha comprobado que los chatbots Gemini y Grok dieron instrucciones para fabricar una bomba. Especialistas siguieron esos planos y lograron construir y detonar un artefacto en un lugar controlado. Google dice que sus últimas actualizaciones bloquean esas técnicas. La empresa de Grok no respondió a la BBC.
+
+Y Google ha presentado Nano Banana 3, su modelo de imagen. Separa una imagen en capas, genera fondos transparentes y permite cambiar un objeto sin tocar el resto. Ya está disponible en la aplicación de Gemini.
+
+Eso es todo por hoy en tres minutos de tecnología. Buen miércoles, y hasta mañana.

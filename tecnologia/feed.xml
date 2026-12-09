@@ -7,7 +7,7 @@
     <description>Lo que se mueve en la tecnología, contado en tres minutos cada mañana: inteligencia artificial, startups y sus rondas, grandes tecnológicas, ciberseguridad y los lanzamientos que importan. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa tecnológica española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 03:52:03 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:46:25 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Lo que se mueve en la tecnología, contado en tres minutos cada mañana: inteligencia artificial, startups y sus rondas, grandes tecnológicas, ciberseguridad y los lanzamientos que importan. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa tecnológica española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Tech News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Miércoles 9 de diciembre: chips de Nvidia desviados a China y una ley para la IA</title>
+      <description>La justicia de EE.UU. acusa a Megaspeed de desviar a China servidores con chips de Nvidia por más de 2.500 millones de dólares. Brad Smith, de Microsoft, pide una ley de seguridad de la IA. Una investigación de la BBC logra que chatbots den instrucciones para una bomba. Cierre: Nano Banana 3, el nuevo modelo de imagen de Google.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 03:45:06 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-09.mp3" length="2338943" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-09.mp3</link>
+      <itunes:duration>146</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-09.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-09.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Lunes 7 de diciembre: el fiscal general de Estados Unidos sale en defensa de Nvidia</title>
       <description>Abrió con el respaldo del fiscal general Todd Blanche a Nvidia el domingo 6 (sin pruebas de delitos; el Departamento de Justicia investiga cómo llegan servidores a China), las 260 respuestas de no recuerdo o no lo sé de Jensen Huang en la transcripción de su primera declaración y las apuestas de Kalshi y Polymarket, por encima del 50 por ciento, de que deje Nvidia antes de que acabe 2027. Siguieron la previsión de IDC de 953 millones de móviles enviados en 2027 (-12,6 por ciento, primera vez bajo mil millones desde 2012, precio medio de 682 dólares, +16,5 por ciento, por la crisis de la memoria) con Lu Weibing, de Xiaomi, previendo renovaciones cada cuatro o cinco años; los primeros grupos interoperables de WhatsApp con Balsio en Europa por la Ley de Mercados Digitales (hasta 20 personas, solo móvil); el balance de Javier Candau, del Centro Criptológico Nacional (228 incidentes críticos, el 63,6 por ciento con atacante español, parchear en 24 horas), y el cierre de Anything, startup de vibe coding valorada en 100 millones (editor apagado el 11 de diciembre, apps fuera el 4 de enero, exportación hasta marzo). Cierre ligero: Counterpoint Research cifra en más de 38.000 los humanoides enviados en 2026, con el entretenimiento como primer uso y más de 300 robots de AGIBOT en el parque Chimelong de Zhuhai.
