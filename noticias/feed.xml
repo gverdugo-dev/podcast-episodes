@@ -7,7 +7,7 @@
     <description>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 03:44:34 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 03:45:05 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Jueves 10 de diciembre: Audi plantea despedir a veinte mil empleados</title>
+      <description>Audi plantea despedir a 20.000 empleados en Alemania y recortar un 20% el salario a los que se queden, con rechazo sindical. El Supremo confirma la absolución de Dani Alves y Puigdemont regresa a Cataluña el sábado 12, con el Govern sin pagar su conferencia del 17. Cierre: un estudio con ratones sobre la memoria en el envejecimiento.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 03:43:18 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-10.mp3" length="2325151" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-10.mp3</link>
+      <itunes:duration>145</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-10.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-10.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Miércoles 9 de diciembre: prisión sin fianza para Sito Miñanco</title>
       <description>Sito Miñanco ingresa en prisión sin fianza por la cocaína de A Guarda, con más de cinco mil kilos intervenidos. Ulrich Siegmund, de AfD, es elegido primer ministro de Sajonia-Anhalt. Lecornu aprueba por decreto el presupuesto de la Seguridad Social y las mociones de censura se votarán el viernes. Cierre: las primeras imágenes del telescopio Roman de la NASA.
