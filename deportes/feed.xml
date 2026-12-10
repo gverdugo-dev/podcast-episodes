@@ -7,7 +7,7 @@
     <description>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 03:48:28 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 03:48:59 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Sports News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Jueves 10 de diciembre: el Madrid se clasifica entre los ocho primeros de la Champions</title>
+      <description>El Real Madrid ganó al Arsenal en el Emirates y se clasificó matemáticamente entre los ocho primeros, con Vinicius en el banquillo y Diomande en el once. El Atlético empató 1-1 en Eindhoven con el PSV, con penalti de Grimaldo e igualada de Ricardo Pepi, y queda casi fuera del top ocho. Cierre: el Betis y el Como empataron 0-0 en La Cartuja y el Betis celebró su lluvia de peluches solidaria.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 03:47:35 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-10.mp3" length="1835008" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-10.mp3</link>
+      <itunes:duration>142</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-10.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-10.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Miércoles 9 de diciembre: el Barça tumba al City y Valera suena en el Atlético</title>
       <description>El Barça vence 2-1 al Manchester City y empata con el Real Madrid en cabeza de la Liga de Campeones. Mourinho deja a Mbappé en manos de los médicos antes del Arsenal. Germán Valera, del Elche, está en la agenda del Atlético y la Real Sociedad. Cierre: Sindarov lidera el Mundial de ajedrez 7-5 el día de su 21 cumpleaños.
