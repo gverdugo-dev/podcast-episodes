@@ -1,0 +1,13 @@
+Hoy es jueves, 10 de diciembre.
+
+El Tribunal General de la Unión Europea mantiene el veto a Meta para personalizar anuncios sin consentimiento. ChatGPT es la aplicación gratuita más descargada del iPhone en España. Y el Supremo de Estados Unidos amplía quién puede reclamar por la privacidad de sus datos de vídeo.
+
+El Tribunal General de la Unión Europea rechaza el recurso de Meta contra una decisión de octubre de 2023. La empresa no puede usar la información de los usuarios de Facebook e Instagram para publicidad personalizada sin su consentimiento. El tribunal considera que esos anuncios no son esenciales para el funcionamiento de las dos redes. Además, la prohibición se extiende a todo el Espacio Económico Europeo. Contra la sentencia cabe recurso de casación ante el Tribunal de Justicia, en dos meses y diez días.
+
+ChatGPT ha sido la aplicación gratuita más descargada del iPhone en España en el ranking anual de Apple. Por delante de Gemini, de WhatsApp y de TikTok. La inteligencia artificial lidera la lista. En el iPad, ChatGPT y Gemini ocupan los dos primeros puestos. El fenómeno no se repite en todos los países: en México y en Argentina, WhatsApp encabeza las listas.
+
+Y el Tribunal Supremo de Estados Unidos ha dictado una sentencia unánime, nueve votos a cero, contra Paramount. Un suscriptor del boletín de 247Sports la demandó por compartir con Facebook, mediante un código de rastreo, los vídeos que veía. El tribunal le da la razón: la ley de privacidad de vídeo de 1988 protege también a quien se suscribe a un servicio, aunque nunca haya comprado un vídeo. La ley permite reclamar 2.500 dólares por cada violación. El caso vuelve ahora a los tribunales inferiores.
+
+Y un regreso para cerrar. Kodak vuelve a fabricar microfilm, la película fotográfica del siglo pasado, pensada para conservar documentos hasta quinientos años. Como respaldo analógico, no puede alterarse ni borrarse con ransomware, y no depende de software ni de electricidad. Saldrá a la venta en 2027.
+
+Hasta aquí la tecnología de hoy. Buen jueves, y nos vemos mañana.

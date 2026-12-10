@@ -7,7 +7,7 @@
     <description>Lo que se mueve en la tecnología, contado en tres minutos cada mañana: inteligencia artificial, startups y sus rondas, grandes tecnológicas, ciberseguridad y los lanzamientos que importan. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa tecnológica española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 03:46:25 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 03:47:42 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Lo que se mueve en la tecnología, contado en tres minutos cada mañana: inteligencia artificial, startups y sus rondas, grandes tecnológicas, ciberseguridad y los lanzamientos que importan. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa tecnológica española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Tech News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Jueves 10 de diciembre: el veto europeo a los anuncios personalizados de Meta</title>
+      <description>La UE mantiene el veto a Meta para usar datos en publicidad personalizada sin consentimiento, con recurso posible en dos meses y diez días. ChatGPT es la app gratuita más descargada del iPhone en España. El Supremo de EE. UU. da la razón a un suscriptor de 247Sports contra Paramount por privacidad. Cierre: el regreso del microfilm de Kodak, previsto para 2027.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 03:46:16 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-10.mp3" length="2736840" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-10.mp3</link>
+      <itunes:duration>171</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-10.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-10.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Miércoles 9 de diciembre: chips de Nvidia desviados a China y una ley para la IA</title>
       <description>La justicia de EE.UU. acusa a Megaspeed de desviar a China servidores con chips de Nvidia por más de 2.500 millones de dólares. Brad Smith, de Microsoft, pide una ley de seguridad de la IA. Una investigación de la BBC logra que chatbots den instrucciones para una bomba. Cierre: Nano Banana 3, el nuevo modelo de imagen de Google.
