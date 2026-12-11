@@ -7,7 +7,7 @@
     <description>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 03:48:59 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:10:45 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Sports News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Viernes 11 de diciembre: la sub diecisiete, a la final del Mundial</title>
+      <description>España se clasifica para la final del Mundial sub-17 de Qatar (domingo, ante Italia) tras ganar 4-2 a Senegal en los penaltis con una parada de Guille Ponce. En Europa, la Real Sociedad remonta 3-2 al Torreense con doblete de Kubo y es 20.ª, el Celta empata 1-1 en Marsella (32.º) y el Getafe gana 4-1 al Inter d'Escaldes; en Euroliga, el París Basketball (nueve seguidas) gana 80-75 al Real Madrid con Pedro Martínez expulsado y el Valencia cae 104-117 ante el Estrella Roja. El Málaga despide a Juanfran Funes, Javi Gracia rechaza el cargo y negocia con Diego Martínez (Francis Bravo interino ante el Barça el sábado); Aston Martin ficha a Jonathan Wheatley como jefe desde el 1 de enero. Cierre: Sindarov, campeón del mundo de ajedrez 7,5-5,5 ante Gukesh.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 12:08:29 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-11.mp3" length="3279351" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-11.mp3</link>
+      <itunes:duration>205</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-11.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-11.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Jueves 10 de diciembre: el Madrid se clasifica entre los ocho primeros de la Champions</title>
       <description>El Real Madrid ganó al Arsenal en el Emirates y se clasificó matemáticamente entre los ocho primeros, con Vinicius en el banquillo y Diomande en el once. El Atlético empató 1-1 en Eindhoven con el PSV, con penalti de Grimaldo e igualada de Ricardo Pepi, y queda casi fuera del top ocho. Cierre: el Betis y el Como empataron 0-0 en La Cartuja y el Betis celebró su lluvia de peluches solidaria.
