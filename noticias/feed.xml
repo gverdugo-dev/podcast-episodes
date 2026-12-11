@@ -7,7 +7,7 @@
     <description>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 03:45:05 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:02:00 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Viernes 11 de diciembre: Eisenkot releva a Netanyahu en Israel</title>
+      <description>Gadi Eisenkot es investido primer ministro de Israel por 58 votos contra 50, con Lieberman en Defensa y Lapid en Exteriores, y Netanyahu promete desde la oposición tumbarlo. El juez Pedraz interrogará en enero a Santos Cerdán, Leire Díez y Pérez Dolset antes de decidir si pide investigar a Pedro Sánchez, y da al PSOE hasta el 21 de diciembre para entregar facturas; la UE pacta el euro digital para 2029 con un tope de 3.000 euros según Lagarde. PP y Vox celebran sus primeras reuniones presenciales para investir a Feijóo, y la Junta Electoral Central estudia hoy el recurso sobre Melilla, con sus letrados a favor de rechazarlo. Cierre: Inés Fernández-Ordóñez, primera directora de la RAE, toma posesión el 14 de enero.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:05 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-11.mp3" length="2842166" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-11.mp3</link>
+      <itunes:duration>178</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-11.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-11.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Jueves 10 de diciembre: Audi plantea despedir a veinte mil empleados</title>
       <description>Audi plantea despedir a 20.000 empleados en Alemania y recortar un 20% el salario a los que se queden, con rechazo sindical. El Supremo confirma la absolución de Dani Alves y Puigdemont regresa a Cataluña el sábado 12, con el Govern sin pagar su conferencia del 17. Cierre: un estudio con ratones sobre la memoria en el envejecimiento.
