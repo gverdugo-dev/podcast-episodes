@@ -1,0 +1,17 @@
+Hoy es viernes, 11 de diciembre.
+
+Jensen Huang pide perdón ante el Congreso y cambia la forma de vender los chips de Nvidia. La revista Time elige persona del año al jefe de Anthropic. Y un congresista acusa al FBI de callar una segunda filtración de datos.
+
+Tercera comparecencia en diez días. Jensen Huang, consejero delegado de Nvidia, declaró el jueves a puerta cerrada ante el Comité de Inteligencia de la Cámara de Representantes. Por escrito, llamó a su relación con Alice Huang, directiva de Megaspeed,... un grave error personal. Reconoce que no protegió sus dispositivos como debía. Y anunció otro modelo: Nvidia conservará la propiedad de los sistemas que entrega a las nubes, y estas tendrán que revelar quién los usa. Su chip más nuevo, Vera Rubin, solo se ofrecerá bajo ese marco. El senador Mark Warner quiere volver a citarle en enero.
+
+Dario Amodei, consejero delegado de Anthropic, es la persona del año para la revista Time. Físico de formación, trabajó en OpenAI antes de fundar Anthropic en dos mil veintiuno. Su empresa debutó en Wall Street en noviembre, valorada en un billón y medio de dólares. Time subraya su contradicción: impulsa una tecnología de cuyos riesgos él mismo advierte.
+
+Al menos... cien mil personas. Son las afectadas por el ciberataque de septiembre al FBI, según el congresista Jamie Raskin. Los piratas de ShinyHunters entraron por un fallo sin parchear. Raskin denuncia otra filtración, en noviembre, en una base de datos con más de dieciocho millones de registros, que nunca se notificó formalmente. Según el comité, el director, Kash Patel, pidió no dejar nada por escrito sobre ella. El FBI asegura que avisó al Congreso dentro de plazo.
+
+La falta de financiación frena un gran centro de datos. Nscale, empresa británica participada por Nvidia, ha parado temporalmente las obras de su campus de Virginia Occidental. Anthropic se había comprometido a gastar allí hasta 45.000 millones de dólares. Nscale espera resolver la financiación en el primer trimestre de dos mil veintisiete.
+
+Meta lleva desde el lunes Muse, su agente de inteligencia artificial, a toda la Unión Europea. Un agente no solo responde: hace tareas por el usuario, como comprar o reservar. Para eso pide acceso al correo, los chats y los datos financieros. Y ya lidera las descargas en España.
+
+Diez premios para un solo juego. Grand Theft Auto seis ganó el jueves por la noche el premio al juego del año en The Game Awards, los Oscar del videojuego. Se llevó ocho estatuillas. Con las dos que recibió como juego más esperado, antes incluso de salir a la venta, suma diez: ¡ningún título había ganado tantas!
+
+Esto ha sido tres minutos de tecnología. Feliz viernes, y mañana volvemos.

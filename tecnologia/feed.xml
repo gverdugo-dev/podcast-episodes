@@ -7,7 +7,7 @@
     <description>Lo que se mueve en la tecnología, contado en tres minutos cada mañana: inteligencia artificial, startups y sus rondas, grandes tecnológicas, ciberseguridad y los lanzamientos que importan. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa tecnológica española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 03:47:42 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:06:18 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Lo que se mueve en la tecnología, contado en tres minutos cada mañana: inteligencia artificial, startups y sus rondas, grandes tecnológicas, ciberseguridad y los lanzamientos que importan. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa tecnológica española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Tech News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Viernes 11 de diciembre: Jensen Huang pide perdón ante el Congreso</title>
+      <description>Abrió con la tercera comparecencia de Jensen Huang, el jueves 10 a puerta cerrada ante el Comité de Inteligencia de la Cámara: llamó grave error personal a su relación con Alice Huang, de Megaspeed, admitió no proteger sus dispositivos y anunció que Nvidia conservará la propiedad de sus sistemas, con nubes obligadas a revelar usuarios y Vera Rubin solo bajo ese marco; Mark Warner quiere citarle en enero. Siguieron Dario Amodei, de Anthropic, persona del año de Time; el ciberataque de ShinyHunters al FBI (100.000 afectados según Jamie Raskin, que denuncia una segunda filtración no notificada en una base de 18 millones de registros y acusa a Kash Patel); la pausa de Nscale en su campus de Virginia Occidental para Anthropic (hasta 45.000 millones de dólares, financiación esperada en el primer trimestre de 2027), y la llegada de Muse, el agente de Meta, a la UE con acceso a correo, chats y datos financieros. Cierre ligero: GTA VI, juego del año en The Game Awards con ocho premios y récord de diez en total.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 12:04:07 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-11.mp3" length="3607031" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-11.mp3</link>
+      <itunes:duration>225</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-11.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-11.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Jueves 10 de diciembre: el veto europeo a los anuncios personalizados de Meta</title>
       <description>La UE mantiene el veto a Meta para usar datos en publicidad personalizada sin consentimiento, con recurso posible en dos meses y diez días. ChatGPT es la app gratuita más descargada del iPhone en España. El Supremo de EE. UU. da la razón a un suscriptor de 247Sports contra Paramount por privacidad. Cierre: el regreso del microfilm de Kodak, previsto para 2027.
