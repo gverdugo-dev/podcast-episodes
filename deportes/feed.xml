@@ -7,7 +7,7 @@
     <description>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 12:10:45 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 03:51:42 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Sports News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Domingo 13 de diciembre: el Barça golea en Málaga y Joshua gana a Fury</title>
+      <description>El Barça golea 0-6 al Málaga en La Rosaleda (doblete de Fermín, penalti de Raphinha, que suma 22 en Liga, doblete de Gabriel Jesus y gol de Adeyemi); el Málaga de Francis Bravo sigue colista y sin ganar. Anthony Joshua gana a Tyson Fury en Cardiff por decisión mayoritaria (116-112, 116-112, 114-114) y es campeón de los pesados por tercera vez; los Celtics ganan la Copa NBA 94-84 a los Spurs de Wembanyama y Hugo González es el primer español en lograrla; en la Premier, City 3-3 Chelsea de Xabi Alonso y Liverpool 0-0 Leeds, lo que favorece al Arsenal; Martín Landaluce gana a Rei Sakamoto y juega hoy a las 17.00 la final de las Next Gen ATP Finals. Cierre: récord mundial de asistencia al pádel, 17.448 espectadores en el Palau Sant Jordi en las semifinales de las Premier Padel Finals; Bea González y Paula Josemaría juegan hoy la final.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 03:49:50 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-13.mp3" length="3410591" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-13.mp3</link>
+      <itunes:duration>213</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-13.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-13.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Viernes 11 de diciembre: la sub diecisiete, a la final del Mundial</title>
       <description>España se clasifica para la final del Mundial sub-17 de Qatar (domingo, ante Italia) tras ganar 4-2 a Senegal en los penaltis con una parada de Guille Ponce. En Europa, la Real Sociedad remonta 3-2 al Torreense con doblete de Kubo y es 20.ª, el Celta empata 1-1 en Marsella (32.º) y el Getafe gana 4-1 al Inter d'Escaldes; en Euroliga, el París Basketball (nueve seguidas) gana 80-75 al Real Madrid con Pedro Martínez expulsado y el Valencia cae 104-117 ante el Estrella Roja. El Málaga despide a Juanfran Funes, Javi Gracia rechaza el cargo y negocia con Diego Martínez (Francis Bravo interino ante el Barça el sábado); Aston Martin ficha a Jonathan Wheatley como jefe desde el 1 de enero. Cierre: Sindarov, campeón del mundo de ajedrez 7,5-5,5 ante Gukesh.
