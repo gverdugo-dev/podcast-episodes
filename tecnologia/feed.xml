@@ -7,7 +7,7 @@
     <description>Lo que se mueve en la tecnología, contado en tres minutos cada mañana: inteligencia artificial, startups y sus rondas, grandes tecnológicas, ciberseguridad y los lanzamientos que importan. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa tecnológica española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 12:06:18 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 03:48:01 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Lo que se mueve en la tecnología, contado en tres minutos cada mañana: inteligencia artificial, startups y sus rondas, grandes tecnológicas, ciberseguridad y los lanzamientos que importan. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa tecnológica española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Tech News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Domingo 13 de diciembre: un ataque a un proveedor de pagos expone a medio millón de pasajeros de Ryanair</title>
+      <description>Abrió con las filtraciones avisadas el sábado 12 por Ryanair (unos 500.000 pasajeros, sin datos de pago) y Jet2 (75.000, 23 con datos de pago) a través de su proveedor de pagos APEXX, y por Wizz Air (acceso detectado el jueves 10 a correos y contraseñas cifradas). Siguieron Gavin Weinberg (exAnthropic) y Jasmine Wang (exOpenAI), que se unen a Encode para pedir leyes que frenen la IA (Claude pasó del 1 al 26 por ciento de la investigación de Anthropic entre febrero y agosto); la filtración de datos de pacientes de HM Hospitales (DNI, contacto e historia clínica; lo supo el 4 de diciembre, lo hizo público el viernes 11, sin cifra de afectados); el segundo rechazo de Valonia a un centro de datos de Google en Écaussinnes (de 60 a 162 megavatios) y las primeras cifras de OpenAI sobre el consumo de ChatGPT (0,33 Wh por consulta típica, media de 2,9, -27 por ciento entre marzo y julio). Cierre ligero: el origen de la tecla Esc, ideada hacia 1960 por Bob Bemer.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 03:46:00 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-13.mp3" length="3473284" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-13.mp3</link>
+      <itunes:duration>217</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-13.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-13.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Viernes 11 de diciembre: Jensen Huang pide perdón ante el Congreso</title>
       <description>Abrió con la tercera comparecencia de Jensen Huang, el jueves 10 a puerta cerrada ante el Comité de Inteligencia de la Cámara: llamó grave error personal a su relación con Alice Huang, de Megaspeed, admitió no proteger sus dispositivos y anunció que Nvidia conservará la propiedad de sus sistemas, con nubes obligadas a revelar usuarios y Vera Rubin solo bajo ese marco; Mark Warner quiere citarle en enero. Siguieron Dario Amodei, de Anthropic, persona del año de Time; el ciberataque de ShinyHunters al FBI (100.000 afectados según Jamie Raskin, que denuncia una segunda filtración no notificada en una base de 18 millones de registros y acusa a Kash Patel); la pausa de Nscale en su campus de Virginia Occidental para Anthropic (hasta 45.000 millones de dólares, financiación esperada en el primer trimestre de 2027), y la llegada de Muse, el agente de Meta, a la UE con acceso a correo, chats y datos financieros. Cierre ligero: GTA VI, juego del año en The Game Awards con ocho premios y récord de diez en total.

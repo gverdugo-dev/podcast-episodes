@@ -1,0 +1,17 @@
+Hoy es domingo, 13 de diciembre.
+
+Medio millón de pasajeros de Ryanair, expuestos por un ataque a la empresa que cobra sus billetes. Dos antiguos expertos en seguridad de OpenAI y Anthropic piden leyes para frenar a sus antiguas empresas. Y HM Hospitales admite una filtración de datos médicos.
+
+Ryanair, Jet2 y Wizz Air avisaron el sábado de filtraciones de datos de sus clientes. Las dos primeras comparten origen: APEXX, la empresa externa que gestiona sus pagos. En Ryanair hay unos... 500.000 pasajeros afectados, con nombre, contacto y número de reserva, pero sin datos de pago. En Jet2 son 75.000, y en veintitrés casos sí salieron los de pago. Wizz Air es otro caso: el jueves detectó un acceso a correos y contraseñas cifradas, y pide a sus clientes que las cambien.
+
+Gavin Weinberg, de Anthropic, y Jasmine Wang, despedida hace poco de OpenAI, trabajaban en seguridad. Ahora se unen a Encode, una organización sin ánimo de lucro, para pedir leyes que frenen el ritmo de la inteligencia artificial. Weinberg da un dato. Claude, el modelo de Anthropic, participaba en el uno por ciento de la investigación de la empresa en febrero... y en cerca del VEINTISÉIS por ciento en agosto.
+
+Nombre, DNI, teléfono y datos de la historia clínica. Es lo que se ha publicado en internet de pacientes de HM Hospitales, uno de los grandes grupos de la sanidad privada. El grupo lo supo el cuatro de diciembre y no lo hizo público hasta el viernes. Aún no sabe cuántos pacientes están afectados. Pide desconfiar de llamadas y mensajes inesperados.
+
+Segundo no a Google en dos semanas. Valonia, en Bélgica, le niega el permiso para un centro de datos cerca de Bruselas. Google había cambiado el proyecto a mitad de trámite: de sesenta a ciento sesenta y dos megavatios, casi el triple. La región rechaza además que cubra de hormigón más del sesenta por ciento de la parcela.
+
+¿Cuánta electricidad gasta una pregunta a ChatGPT? OpenAI ha dado la cifra por primera vez: cero coma treinta y tres vatios hora en una consulta típica. Es como tener la tele encendida quince segundos. La media, con las tareas más pesadas, sube a dos coma nueve. Entre marzo y julio, ese gasto bajó un veintisiete por ciento.
+
+La tecla Esc tiene más de sesenta años. La ideó hacia mil novecientos sesenta Bob Bemer, un ingeniero vinculado a IBM. Al principio no era una tecla, sino un código: una orden para que el ordenador saliera de una tarea y pasara a otra. Después saltó a los teclados. ¡Y hoy la pulsamos casi sin pensar!
+
+Gracias por escuchar tres minutos de tecnología. Que la semana empiece tranquila.
