@@ -7,7 +7,7 @@
     <description>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Sun, 13 Dec 2026 03:43:56 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 03:44:57 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Lunes 14 de diciembre: muere Pasqual Maragall</title>
+      <description>Pasqual Maragall muere el domingo 13 a los 85 años en su casa de Barcelona tras casi dos décadas con alzhéimer; Salvador Illa habla de un día triste y la capilla ardiente abre el miércoles 16 en el Palau de la Generalitat. Pedro Sánchez recibe hoy a Alberto Núñez Feijóo en la Moncloa para el traspaso de poderes, primera reunión en 21 meses, con Feijóo pidiendo un equipo de relevo y el PP molesto por la filtración de sus 93 peticiones; Yair Lapid anuncia que Israel volverá a tener embajador en Madrid, sin él desde mayo de 2024, y reabrirá la embajada en Irlanda. Más de 30.000 personas marchan en Madrid por la educación pública al cumplirse dos meses de huelga indefinida, con la consejera Mercedes Zarzalejo calificando de inasumibles las demandas; cierre: la Guardia Civil y la protectora Engrescats retiran 68 perros de una finca de Amposta y su dueño, vulnerable, conserva cinco.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 03:43:01 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-14.mp3" length="2813327" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-14.mp3</link>
+      <itunes:duration>176</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-14.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-14.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Domingo 13 de diciembre: Puigdemont vuelve a Cataluña</title>
       <description>Carles Puigdemont regresa a Cataluña el sábado 12 tras la amnistía: lo recibe Josep Rull en el Parlament, saluda con frialdad a Junqueras y pide en la Ciutadella, ante unas 8.000 personas, rehacer las mayorías del independentismo. Las explosiones en la fábrica Prva Iskra de Baric, cerca de Belgrado, dejan 11 muertos y más de 1.600 heridos, y el ministro de Defensa Bratislav Gasic no descarta un sabotaje; Santiago Abascal debuta fuera de España en el Atreju de Giorgia Meloni en Roma, promete un cambio profundo pero tranquilo y calla sobre la negociación con el PP. Pasqual Maragall, de 85 años y con alzhéimer desde 2007, está en estado grave en su casa; cierre: la muralla fenicia de La Fonteta en Guardamar del Segura, 52 metros y dos torres, ya visitable.
