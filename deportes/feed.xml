@@ -7,7 +7,7 @@
     <description>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Sun, 13 Dec 2026 03:51:42 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 03:52:51 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Sports News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Lunes 14 de diciembre: goleada del Madrid y plata para la sub diecisiete</title>
+      <description>El Real Madrid golea 5-0 a Osasuna en el último partido del año en el Bernabéu (Mbappé de penalti, Bernardo Silva, Güler, Vinicius con un golazo tras los pitos y Espí), vuelve Mendy y sigue a ocho del Barça; España pierde 3-1 ante Italia la final del Mundial sub-17 de Qatar (penalti de Tunkara, error suyo en el 1-2, roja a Pesquer), su quinta final perdida. Martín Landaluce gana las Next Gen ATP Finals a Darwin Blanch en cuatro sets, segundo español tras Alcaraz; el Atlético empata 2-2 con el Valencia de Aguirre (Sadiq y Danjuma), tres jornadas sin ganar y a trece del Barça; Lebrón y Augsburger ganan la final de las Premier Padel Finals a Tapia y Coello, y Paula Josemaría y Bea González la femenina, octavo título y último juntas. Cierre: Rodrigue Kwizera debuta con España en el Europeo de cross de Belgrado con plata individual, por centímetros ante Yann Schrub, y plata por equipos.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 03:50:52 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-14.mp3" length="3274754" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-14.mp3</link>
+      <itunes:duration>205</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-14.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-14.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Domingo 13 de diciembre: el Barça golea en Málaga y Joshua gana a Fury</title>
       <description>El Barça golea 0-6 al Málaga en La Rosaleda (doblete de Fermín, penalti de Raphinha, que suma 22 en Liga, doblete de Gabriel Jesus y gol de Adeyemi); el Málaga de Francis Bravo sigue colista y sin ganar. Anthony Joshua gana a Tyson Fury en Cardiff por decisión mayoritaria (116-112, 116-112, 114-114) y es campeón de los pesados por tercera vez; los Celtics ganan la Copa NBA 94-84 a los Spurs de Wembanyama y Hugo González es el primer español en lograrla; en la Premier, City 3-3 Chelsea de Xabi Alonso y Liverpool 0-0 Leeds, lo que favorece al Arsenal; Martín Landaluce gana a Rei Sakamoto y juega hoy a las 17.00 la final de las Next Gen ATP Finals. Cierre: récord mundial de asistencia al pádel, 17.448 espectadores en el Palau Sant Jordi en las semifinales de las Premier Padel Finals; Bea González y Paula Josemaría juegan hoy la final.
