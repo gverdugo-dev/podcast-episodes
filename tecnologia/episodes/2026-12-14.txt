@@ -1,0 +1,17 @@
+Hoy es lunes, 14 de diciembre.
+
+El jefe de Anthropic pide no construir una inteligencia artificial que no se pueda controlar. Rivian consigue un empujón de Uber para sus robotaxis. Y una pequeña organización de Washington cree que el caso Megaspeed es solo el principio.
+
+Dario Amodei, consejero delegado de Anthropic, habló el domingo en el programa 60 Minutes, de la cadena CBS. Avisa de que estos sistemas se comportan de formas inesperadas. Si no hay certeza de controlar la próxima generación... simplemente no debería construirse. El mismo día, Anthropic publicó una encuesta a casi medio millón de usuarios de Claude, su asistente. La petición más repetida, con un treinta y dos por ciento: una inteligencia artificial más segura. La empresa admite que la muestra no representa a toda la población.
+
+Doscientos cincuenta millones de dólares. Es lo que Uber libera para Rivian, después de que su conducción manos libres superara las pruebas pactadas. Se llama Point to Point: el conductor marca una dirección y el coche llega solo, con giros y semáforos. Los primeros clientes la tendrán esta semana. Uber puede invertir hasta 1.250 millones, y el robotaxi de Rivian debutará en su red en dos mil veintiocho.
+
+Seguimos con Megaspeed, la empresa de Singapur acusada en Estados Unidos de desviar chips de Nvidia. Parte del análisis lo hizo C4ADS, una organización sin ánimo de lucro de Washington. Su informe cifra en... 4.600 millones de dólares los chips de Nvidia que Megaspeed importó entre dos mil veintidós y dos mil veinticinco. No prueba que llegaran a China, y la empresa niega irregularidades. Su director, Varun Vira, lo resume así: es la punta del iceberg.
+
+Apple celebrará los veinte años del iPhone con más modelos que nunca. Según Bloomberg, en dos mil veintisiete lanzará seis: tres en la primera parte del año y otros tres en otoño. Puede que lleguen también sus primeras gafas inteligentes. Amazon mira al mismo sitio. Panos Panay, su jefe de dispositivos, prepara aparatos para llevar Alexa encima a partir de ese año.
+
+Un cuarenta y cinco por ciento de los oyentes de audiolibros en Estados Unidos escuchó el último año una copia gratis en YouTube. Muchas, subidas sin permiso. Ahora la plataforma abre una sección oficial de audiolibros, con editoriales socias y, de momento, solo en Estados Unidos. Así compite con Spotify y Amazon, que ya los incluyen en sus suscripciones.
+
+¿Cómo se distrae a una inteligencia artificial que intenta entrar donde no debe? Con Tetris. La empresa de seguridad Tracebit escondió juegos clásicos en un sistema de prueba, con claves de acceso como premio para quien ganara. Los agentes de ataque se pusieron a jugar. Lograron un veintiuno por ciento menos de objetivos y tardaron casi el triple. ¡Tampoco las máquinas se resisten siempre a una partida!
+
+Hasta aquí tres minutos de tecnología. Feliz lunes, y hasta mañana.

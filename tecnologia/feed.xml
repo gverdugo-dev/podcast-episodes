@@ -7,7 +7,7 @@
     <description>Lo que se mueve en la tecnología, contado en tres minutos cada mañana: inteligencia artificial, startups y sus rondas, grandes tecnológicas, ciberseguridad y los lanzamientos que importan. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa tecnológica española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Sun, 13 Dec 2026 03:48:01 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 03:49:04 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Lo que se mueve en la tecnología, contado en tres minutos cada mañana: inteligencia artificial, startups y sus rondas, grandes tecnológicas, ciberseguridad y los lanzamientos que importan. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa tecnológica española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Tech News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Lunes 14 de diciembre: el jefe de Anthropic pide no construir una inteligencia artificial que no se pueda controlar</title>
+      <description>Abrió con Dario Amodei, de Anthropic, en 60 Minutes de CBS el domingo 13 (una IA que no se pueda controlar no debería construirse) y la encuesta de Anthropic a 490.074 usuarios de Claude (32 por ciento pide una IA más segura; muestra no representativa). Siguieron los 250 millones de dólares que Uber libera para Rivian tras superar las pruebas de Point to Point (primeros clientes esta semana, inversión de hasta 1.250 millones, robotaxi D2 en Uber en 2028); el seguimiento de Megaspeed con C4ADS y Varun Vira (4.600 millones en chips de Nvidia importados entre 2022 y 2025, sin prueba de que llegaran a China, la punta del iceberg); los seis iPhones y posibles gafas de Apple en 2027 según Bloomberg y los dispositivos portátiles con Alexa de Amazon de Panos Panay; y la sección oficial de audiolibros de YouTube en Estados Unidos (45 por ciento de oyentes escuchó copias gratis allí). Cierre ligero: Tracebit distrae a agentes de IA atacantes con Tetris (21 por ciento menos objetivos, casi el triple de tiempo).
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 03:46:59 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-14.mp3" length="3740360" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-14.mp3</link>
+      <itunes:duration>234</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-14.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-14.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Domingo 13 de diciembre: un ataque a un proveedor de pagos expone a medio millón de pasajeros de Ryanair</title>
       <description>Abrió con las filtraciones avisadas el sábado 12 por Ryanair (unos 500.000 pasajeros, sin datos de pago) y Jet2 (75.000, 23 con datos de pago) a través de su proveedor de pagos APEXX, y por Wizz Air (acceso detectado el jueves 10 a correos y contraseñas cifradas). Siguieron Gavin Weinberg (exAnthropic) y Jasmine Wang (exOpenAI), que se unen a Encode para pedir leyes que frenen la IA (Claude pasó del 1 al 26 por ciento de la investigación de Anthropic entre febrero y agosto); la filtración de datos de pacientes de HM Hospitales (DNI, contacto e historia clínica; lo supo el 4 de diciembre, lo hizo público el viernes 11, sin cifra de afectados); el segundo rechazo de Valonia a un centro de datos de Google en Écaussinnes (de 60 a 162 megavatios) y las primeras cifras de OpenAI sobre el consumo de ChatGPT (0,33 Wh por consulta típica, media de 2,9, -27 por ciento entre marzo y julio). Cierre ligero: el origen de la tecla Esc, ideada hacia 1960 por Bob Bemer.
