@@ -7,7 +7,7 @@
     <description>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 03:44:57 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 03:45:22 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Martes 15 de diciembre: Vox se sienta en el traspaso de poderes</title>
+      <description>Tras la reunión del lunes 14 en la Moncloa, el traspaso de poderes queda en manos de Félix Bolaños y Diego Rubio por el Gobierno y Alma Ezcurra y Marta Varela por el PP; Feijóo invita a Vox, Santiago Abascal acepta sin comprometer su entrada en el Gobierno, y Feijóo sale sin documentos ni fechas, con la promesa de Sánchez de darle la información por escrito. En el G20 de Miami, Vladímir Putin niega por videoconferencia haber invadido Ucrania, Von der Leyen le replica y Trump celebra una tregua de Navidad y un canje de unos 1.700 soldados por bando; el Consejo de Ministros aprueba hoy la subida del 3,5% de las pensiones para 2027 (hasta el 14,2% las mínimas y no contributivas, unos 775 euros al año para la jubilación media). La UE aplaza a petición de España la votación sobre las sanciones a 68 dirigentes venezolanos, que caducan el 10 de enero, con Kaja Kallas a favor de excluir a Delcy Rodríguez y el PP en contra; cierre: el BCE presenta los nuevos billetes de euro con seis aves y ríos, para principios de los años treinta.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 03:43:36 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-15.mp3" length="2653248" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-15.mp3</link>
+      <itunes:duration>166</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-15.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-15.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Lunes 14 de diciembre: muere Pasqual Maragall</title>
       <description>Pasqual Maragall muere el domingo 13 a los 85 años en su casa de Barcelona tras casi dos décadas con alzhéimer; Salvador Illa habla de un día triste y la capilla ardiente abre el miércoles 16 en el Palau de la Generalitat. Pedro Sánchez recibe hoy a Alberto Núñez Feijóo en la Moncloa para el traspaso de poderes, primera reunión en 21 meses, con Feijóo pidiendo un equipo de relevo y el PP molesto por la filtración de sus 93 peticiones; Yair Lapid anuncia que Israel volverá a tener embajador en Madrid, sin él desde mayo de 2024, y reabrirá la embajada en Irlanda. Más de 30.000 personas marchan en Madrid por la educación pública al cumplirse dos meses de huelga indefinida, con la consejera Mercedes Zarzalejo calificando de inasumibles las demandas; cierre: la Guardia Civil y la protectora Engrescats retiran 68 perros de una finca de Amposta y su dueño, vulnerable, conserva cinco.
