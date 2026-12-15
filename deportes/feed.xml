@@ -7,7 +7,7 @@
     <description>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 03:52:51 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 03:53:28 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Sports News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Martes 15 de diciembre: Vasseur deja Ferrari y Cubarsí gana el Golden Boy</title>
+      <description>Fred Vasseur dimite como jefe de Ferrari por motivos personales tras un 2026 marcado por los choques entre Hamilton y Leclerc; Benedetto Vigna asume de forma interina y suenan Horner y Rivola. El Espanyol empata 1-1 con el Celta (Javi Hernández, Ilaix Moriba) tras fallar Javi Puado dos penaltis en el descuento, uno parado por Radu y repetido; Pau Cubarsí gana el Golden Boy, cuarto azulgrana en seis años; el Getafe, en descenso, vive la bronca de Bordalás con Gonzalo Fernández en Anoeta y Ángel Torres asume la culpa y aplaza decisiones hasta Ajax y Levante; el Manchester United de Pochettino es penúltimo con 11 puntos tras perder 2-1 con el Crystal Palace y la afición denuncia una ruptura total con el club. Cierre: Venus Williams quiere jugar el dobles de Los Ángeles 2028 con Serena. Esta noche, Zaragoza-Barça de Copa.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 03:51:17 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-15.mp3" length="3879541" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-15.mp3</link>
+      <itunes:duration>242</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-15.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-15.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Lunes 14 de diciembre: goleada del Madrid y plata para la sub diecisiete</title>
       <description>El Real Madrid golea 5-0 a Osasuna en el último partido del año en el Bernabéu (Mbappé de penalti, Bernardo Silva, Güler, Vinicius con un golazo tras los pitos y Espí), vuelve Mendy y sigue a ocho del Barça; España pierde 3-1 ante Italia la final del Mundial sub-17 de Qatar (penalti de Tunkara, error suyo en el 1-2, roja a Pesquer), su quinta final perdida. Martín Landaluce gana las Next Gen ATP Finals a Darwin Blanch en cuatro sets, segundo español tras Alcaraz; el Atlético empata 2-2 con el Valencia de Aguirre (Sadiq y Danjuma), tres jornadas sin ganar y a trece del Barça; Lebrón y Augsburger ganan la final de las Premier Padel Finals a Tapia y Coello, y Paula Josemaría y Bea González la femenina, octavo título y último juntas. Cierre: Rodrigue Kwizera debuta con España en el Europeo de cross de Belgrado con plata individual, por centímetros ante Yann Schrub, y plata por equipos.
