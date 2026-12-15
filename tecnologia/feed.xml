@@ -7,7 +7,7 @@
     <description>Lo que se mueve en la tecnología, contado en tres minutos cada mañana: inteligencia artificial, startups y sus rondas, grandes tecnológicas, ciberseguridad y los lanzamientos que importan. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa tecnológica española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 03:49:04 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 03:49:36 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Lo que se mueve en la tecnología, contado en tres minutos cada mañana: inteligencia artificial, startups y sus rondas, grandes tecnológicas, ciberseguridad y los lanzamientos que importan. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa tecnológica española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Tech News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Martes 15 de diciembre: un ataque a Redsys expone los datos de 500.000 tarjetas</title>
+      <description>Abrió con el ciberataque a Redsys del 30 de noviembre (Cyber Monday), reconocido el lunes 14: unas 500.000 tarjetas tecleadas a mano en compras online con número, caducidad y CVV expuestos, sin fraudes detectados según la empresa, y entre dos y tres millones según fuentes bancarias de El Confidencial. Siguieron la caída de Meta la madrugada del lunes 14 (Instagram, WhatsApp, Facebook y Muse, casi cien países según Downdetector, sin causa explicada); más frases de Dario Amodei, de Anthropic, en 60 Minutes (nadie sabe qué pasa dentro de los modelos, como cultivar una planta) y la réplica de Yann LeCun desde París (la campaña de marketing más estúpida); el veto definitivo de la CMA británica a la compra de Netomnia por Nexfibre, de Telefónica, Liberty Global e InfraVia, por 2.000 millones de libras (Telefónica estudia recurrir, revés para Marc Murtra); y las dos caídas de Microsoft: Azure más de once horas por un error de software con cientos de vuelos cancelados en India, y Teams, OneDrive y Office web en Europa el lunes por la tarde. Cierre ligero: Linus Torvalds pide borrar en Navidad el ruido de arreglos generados por IA y que los estadounidenses aprendan de las vacaciones europeas.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 03:47:31 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-15.mp3" length="3589477" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-15.mp3</link>
+      <itunes:duration>224</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-15.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-15.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Lunes 14 de diciembre: el jefe de Anthropic pide no construir una inteligencia artificial que no se pueda controlar</title>
       <description>Abrió con Dario Amodei, de Anthropic, en 60 Minutes de CBS el domingo 13 (una IA que no se pueda controlar no debería construirse) y la encuesta de Anthropic a 490.074 usuarios de Claude (32 por ciento pide una IA más segura; muestra no representativa). Siguieron los 250 millones de dólares que Uber libera para Rivian tras superar las pruebas de Point to Point (primeros clientes esta semana, inversión de hasta 1.250 millones, robotaxi D2 en Uber en 2028); el seguimiento de Megaspeed con C4ADS y Varun Vira (4.600 millones en chips de Nvidia importados entre 2022 y 2025, sin prueba de que llegaran a China, la punta del iceberg); los seis iPhones y posibles gafas de Apple en 2027 según Bloomberg y los dispositivos portátiles con Alexa de Amazon de Panos Panay; y la sección oficial de audiolibros de YouTube en Estados Unidos (45 por ciento de oyentes escuchó copias gratis allí). Cierre ligero: Tracebit distrae a agentes de IA atacantes con Tetris (21 por ciento menos objetivos, casi el triple de tiempo).

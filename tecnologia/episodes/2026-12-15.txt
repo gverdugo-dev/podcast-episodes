@@ -1,0 +1,17 @@
+Hoy es martes, 15 de diciembre.
+
+Redsys, la empresa que procesa los pagos con tarjeta de la banca española, admite un ataque de hace dos semanas. WhatsApp, Instagram y Facebook se cayeron durante horas en casi cien países. Y el jefe de Anthropic reconoce que nadie sabe del todo cómo funciona la inteligencia artificial.
+
+Unas 500.000 tarjetas bancarias, con sus datos al descubierto. Redsys lo reconoció el lunes: el ataque fue el treinta de noviembre, en pleno Cyber Monday. Quedaron expuestos el número, la caducidad y el código de seguridad. Solo de tarjetas tecleadas a mano al comprar en internet. No afecta a pagos en tiendas físicas, a Bizum ni a tarjetas guardadas. La empresa dice que lo frenó el mismo día y que no ha detectado fraudes. Fuentes bancarias citadas por El Confidencial elevan la cifra... a entre dos y tres millones. El consejo: activar los avisos de cada pago.
+
+Instagram fue la primera en fallar, hacia las cinco de la madrugada del lunes. Después cayeron WhatsApp, Facebook y Muse, el agente de inteligencia artificial de Meta. Downdetector, la web que recoge las quejas de los usuarios, contó casi cien países afectados. Hacia las diez, casi todo funcionaba. Meta no ha explicado la causa.
+
+Más frases de Dario Amodei, de Anthropic, de su entrevista del domingo en 60 Minutes. Admite que nadie en el sector sabe qué pasa dentro de estos modelos. Entrenarlos, dice, se parece más a cultivar una planta que a diseñar un puente. Desde París, el investigador Yann LeCun llama a los avisos de Amodei y Sam Altman... la campaña de marketing más estúpida.
+
+El regulador británico de la competencia tumba la primera gran compra de Telefónica con Marc Murtra al frente. Nexfibre, su sociedad de fibra con Liberty Global e InfraVia, quería comprar Netomnia por 2.000 millones de libras. El regulador cree que dañaría la competencia en la banda ancha mayorista. Telefónica rechaza sus argumentos y estudia recurrir.
+
+Dos caídas seguidas para Microsoft. Azure, su nube, falló más de once horas por un error de software. En India hubo cientos de vuelos cancelados. Por la tarde del lunes, un fallo de red dejó sin servicio Teams, OneDrive y Office web, sobre todo en Europa. Microsoft no ve indicios de ciberataque en la primera.
+
+Linus Torvalds, el creador de Linux, tiene un plan para estas fiestas. Muchos arreglos recientes del sistema, sospecha, los han señalado herramientas de inteligencia artificial. Su consejo: borrar ese ruido sin sentirse culpable. Las máquinas, dice, lo repetirán encantadas más adelante. Y a los programadores de Estados Unidos les pide aprender de los europeos... y tomarse vacaciones de verdad.
+
+Esto ha sido tres minutos de tecnología. Que el martes vaya ligero.
