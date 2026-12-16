@@ -1,0 +1,17 @@
+Hoy es miércoles, 16 de diciembre.
+
+OpenAI enseña a ChatGPT a manejar el Mac con la voz. Otro ciberataque golpea los pagos en España, esta vez en una filial de Indra. Y Europa abre la puerta a la conducción asistida de Tesla.
+
+Se llama Skydive, y es lo nuevo de OpenAI. Una función de ChatGPT para Mac que usa el ordenador mientras le hablas: mueve el cursor, hace clic, escribe y salta entre aplicaciones. En lugar de capturas sueltas, mira un vídeo continuo del escritorio. Según OpenAI, reacciona hasta diecisiete veces más rápido que antes. Sam Altman lo compara con la llegada del iPhone. Pero es caro: con el plan de quinientos dólares al mes, el modo más rápido da para... unas dos horas y cuarenta minutos semanales. Y los suscriptores Pro de España se quedan fuera, de momento.
+
+Horas después del caso Redsys, otro golpe a los pagos. Nuek, la empresa de pagos de Indra, sufrió un ataque en varios servidores la noche del lunes. Cortó el servicio a parte de sus más de ciento cincuenta clientes, como Getnet, del Santander. Dice no ver robo de datos. Redsys desglosa ya sus 500.000 tarjetas: 397.000 nacionales y 103.000 extranjeras. No habrá buscador: avisará cada banco.
+
+Los países de la Unión Europea votaron el martes a favor de la conducción asistida de Tesla. El coche gira, cambia de carril y toma rotondas sin manos en el volante, con el conductor vigilando. La responsabilidad sigue siendo suya. Falta el sí formal de la Comisión Europea, previsto para enero. Después podrá llegar a España, por noventa y nueve euros al mes.
+
+Dos reguladores aprietan a Meta. Francia le impone una multa de doscientos setenta y cinco millones de euros: negaba a las empresas que verifican anuncios un acceso justo a sus datos. Meta dice estar decepcionada. En Reino Unido, el regulador de la competencia le ordena abrir WhatsApp a asistentes de inteligencia artificial rivales, como Instinct, al que había bloqueado.
+
+Apple publica iOS veintisiete punto tres, y trae lo que pedían los dueños del iPhone Duo, su primer plegable: desbloqueo con la cara, usando la cámara frontal. No vale para pagar ni para descargar apps; ahí siguen mandando la huella o el código. La app Salud se renueva, con una estimación de la edad biológica.
+
+La empresa Midcentury puso a trabajar a veinte modelos de inteligencia artificial con brazos robóticos de verdad. Clasificar tornillos, recoger vasos, enchufar un cable. El mejor, de OpenAI, acertó... el cuarenta y ocho por ciento de las veces. Ordenó todos los tornillos, pero no recogió ni un vaso de la mesa giratoria. ¡Once de los doce modelos especializados en robots no superaron ninguna prueba!
+
+Gracias por escuchar tres minutos de tecnología. Nos oímos mañana.

@@ -7,7 +7,7 @@
     <description>Lo que se mueve en la tecnología, contado en tres minutos cada mañana: inteligencia artificial, startups y sus rondas, grandes tecnológicas, ciberseguridad y los lanzamientos que importan. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa tecnológica española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 03:49:36 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 03:49:19 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Lo que se mueve en la tecnología, contado en tres minutos cada mañana: inteligencia artificial, startups y sus rondas, grandes tecnológicas, ciberseguridad y los lanzamientos que importan. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa tecnológica española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Tech News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Miércoles 16 de diciembre: OpenAI presenta Skydive para manejar el Mac con la voz</title>
+      <description>Abrió con Skydive, la función de ChatGPT para Mac presentada por OpenAI el lunes 14 que maneja el ordenador por voz con vídeo continuo del escritorio (hasta 17 veces más rápida según OpenAI, Sam Altman la compara con el iPhone, unas 2,7 horas semanales en el modo más rápido del plan de 500 dólares, Pro de España excluido). Siguieron el ciberataque a Nuek, filial de pagos de Indra, la noche del lunes (servicio cortado a parte de sus más de 150 clientes como Getnet del Santander, sin robo de datos detectado) con el desglose de Redsys (397.000 tarjetas nacionales y 103.000 extranjeras, sin buscador, avisa cada banco); el voto del martes de los países de la UE a favor de Tesla Assisted Driving (falta la Comisión en enero, 99 euros al mes en España); la multa de 275 millones de la autoridad francesa de competencia a Meta por el caso de los verificadores de anuncios (Adloox) y la orden de la CMA británica de abrir WhatsApp a agentes rivales como Instinct; e iOS 27.3 con desbloqueo facial para el iPhone Duo (no vale para pagos ni descargas) y nueva app Salud. Cierre ligero: la prueba RoboDeploy-0 de Midcentury con 20 modelos y brazos robóticos (el mejor, GPT-6.2 Astra de OpenAI, 48 por ciento; 11 de 12 modelos de robótica sin ningún acierto).
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 03:47:19 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-16.mp3" length="3603270" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-16.mp3</link>
+      <itunes:duration>225</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-16.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-16.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Martes 15 de diciembre: un ataque a Redsys expone los datos de 500.000 tarjetas</title>
       <description>Abrió con el ciberataque a Redsys del 30 de noviembre (Cyber Monday), reconocido el lunes 14: unas 500.000 tarjetas tecleadas a mano en compras online con número, caducidad y CVV expuestos, sin fraudes detectados según la empresa, y entre dos y tres millones según fuentes bancarias de El Confidencial. Siguieron la caída de Meta la madrugada del lunes 14 (Instagram, WhatsApp, Facebook y Muse, casi cien países según Downdetector, sin causa explicada); más frases de Dario Amodei, de Anthropic, en 60 Minutes (nadie sabe qué pasa dentro de los modelos, como cultivar una planta) y la réplica de Yann LeCun desde París (la campaña de marketing más estúpida); el veto definitivo de la CMA británica a la compra de Netomnia por Nexfibre, de Telefónica, Liberty Global e InfraVia, por 2.000 millones de libras (Telefónica estudia recurrir, revés para Marc Murtra); y las dos caídas de Microsoft: Azure más de once horas por un error de software con cientos de vuelos cancelados en India, y Teams, OneDrive y Office web en Europa el lunes por la tarde. Cierre ligero: Linus Torvalds pide borrar en Navidad el ruido de arreglos generados por IA y que los estadounidenses aprendan de las vacaciones europeas.
