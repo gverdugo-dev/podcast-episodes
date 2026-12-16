@@ -7,7 +7,7 @@
     <description>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 03:45:22 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 03:45:01 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Miércoles 16 de diciembre: doce años de cárcel para Fernández Díaz</title>
+      <description>La Audiencia Nacional condena el martes 15 a Jorge Fernández Díaz y Francisco Martínez a 12 años y 3 meses por la operación Kitchen (espionaje a Luis Bárcenas para que sus pruebas no llegaran al caso Gürtel), con 11 años y 11 meses para Villarejo, y Feijóo pide acatar el fallo recurrible. Tras la liberación de más de 300 presos políticos en Venezuela, que el PP atribuye a Feijóo, Delcy Rodríguez le advierte de no poner en riesgo las inversiones españolas y anuncia un acuerdo con Repsol para el miércoles 16; el IPC de noviembre baja al 4% por los carburantes (4,8% sin la rebaja de 20 céntimos), y el concejal del PP de Ribeira Eladio Muñiz es detenido por colaborar con la red de Sito Miñanco en el alijo de 5,6 toneladas, cesado por la alcaldesa María Sampedro y suspendido de militancia. Cierre: La bola negra, de los Javis, iguala el récord con 20 nominaciones a los Goya y entra en cinco shortlists de los Oscar.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 03:43:13 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-16.mp3" length="2894411" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-16.mp3</link>
+      <itunes:duration>181</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-16.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-16.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Martes 15 de diciembre: Vox se sienta en el traspaso de poderes</title>
       <description>Tras la reunión del lunes 14 en la Moncloa, el traspaso de poderes queda en manos de Félix Bolaños y Diego Rubio por el Gobierno y Alma Ezcurra y Marta Varela por el PP; Feijóo invita a Vox, Santiago Abascal acepta sin comprometer su entrada en el Gobierno, y Feijóo sale sin documentos ni fechas, con la promesa de Sánchez de darle la información por escrito. En el G20 de Miami, Vladímir Putin niega por videoconferencia haber invadido Ucrania, Von der Leyen le replica y Trump celebra una tregua de Navidad y un canje de unos 1.700 soldados por bando; el Consejo de Ministros aprueba hoy la subida del 3,5% de las pensiones para 2027 (hasta el 14,2% las mínimas y no contributivas, unos 775 euros al año para la jubilación media). La UE aplaza a petición de España la votación sobre las sanciones a 68 dirigentes venezolanos, que caducan el 10 de enero, con Kaja Kallas a favor de excluir a Delcy Rodríguez y el PP en contra; cierre: el BCE presenta los nuevos billetes de euro con seis aves y ríos, para principios de los años treinta.
