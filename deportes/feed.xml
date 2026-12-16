@@ -7,7 +7,7 @@
     <description>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 03:53:28 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 03:53:23 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Sports News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Miércoles 16 de diciembre: el Barça pasa en Zaragoza y Márquez explica su adiós</title>
+      <description>El Barça gana 0-3 al Zaragoza en dieciseisavos de Copa entre la niebla (Gabriel Jesus dos de cabeza y Adeyemi, las tres asistencias de Cancelo, expulsado por el gesto de las gafas al árbitro; ultras del Ligallo apedrean el autobús y el Zaragoza pide disculpas). Marc Márquez se despide de Ducati en Bolonia y explica su retirada por cinco meses de visión doble, descarta ser probador y quiere un 2027 tranquilo; el Real Madrid pierde 99-100 con el Bayern en Euroliga (18 de 32 triples, 29 de Maledon, triple final de Campazzo al aro), cuarta derrota en seis jornadas y noveno; el COI propone 47 disciplinas para Brisbane 2032, recomienda 38 y deja en evaluación golf, hípica, hockey y waterpolo, con decisión en abril en Punta Cana; el PSG de Luis Enrique juega hoy la final de la Intercontinental ante el Mamelodi Sundowns. Cierre: el CE Europa, de tercera categoría, elimina 1-0 al Málaga con gol de Khalid, que quiere al Barça en octavos.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 03:51:35 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-16.mp3" length="3402231" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-16.mp3</link>
+      <itunes:duration>213</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-16.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-16.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Martes 15 de diciembre: Vasseur deja Ferrari y Cubarsí gana el Golden Boy</title>
       <description>Fred Vasseur dimite como jefe de Ferrari por motivos personales tras un 2026 marcado por los choques entre Hamilton y Leclerc; Benedetto Vigna asume de forma interina y suenan Horner y Rivola. El Espanyol empata 1-1 con el Celta (Javi Hernández, Ilaix Moriba) tras fallar Javi Puado dos penaltis en el descuento, uno parado por Radu y repetido; Pau Cubarsí gana el Golden Boy, cuarto azulgrana en seis años; el Getafe, en descenso, vive la bronca de Bordalás con Gonzalo Fernández en Anoeta y Ángel Torres asume la culpa y aplaza decisiones hasta Ajax y Levante; el Manchester United de Pochettino es penúltimo con 11 puntos tras perder 2-1 con el Crystal Palace y la afición denuncia una ruptura total con el club. Cierre: Venus Williams quiere jugar el dobles de Los Ángeles 2028 con Serena. Esta noche, Zaragoza-Barça de Copa.
