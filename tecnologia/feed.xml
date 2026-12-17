@@ -7,7 +7,7 @@
     <description>Lo que se mueve en la tecnología, contado en tres minutos cada mañana: inteligencia artificial, startups y sus rondas, grandes tecnológicas, ciberseguridad y los lanzamientos que importan. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa tecnológica española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 03:49:19 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:48:31 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Lo que se mueve en la tecnología, contado en tres minutos cada mañana: inteligencia artificial, startups y sus rondas, grandes tecnológicas, ciberseguridad y los lanzamientos que importan. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa tecnológica española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Tech News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Jueves 17 de diciembre: un ciberataque a Aena expone datos de clientes de sus aparcamientos</title>
+      <description>Abrió con el ciberataque a Aena, detectado el lunes 14 y comunicado el miércoles 16: robo de nombre, correo, teléfono y matrícula de usuarios de salas VIP y Aena Parking, sin afectar a los vuelos ni cifra de afectados, con aviso de phishing; se citó también el robo de datos de clientes de SEUR (SEUR Pro). Siguieron la demanda del miércoles de los fiscales de Kentucky, Nuevo México, Nuevo Hampshire y Rhode Island contra OpenAI, Anthropic, Google, Meta y SpaceX para frenar la IA de alto riesgo sin verificación independiente (al menos un 10 por ciento del cálculo a seguridad; Anthropic apoya la supervisión pero rechaza la demanda); el acuerdo de 1.000 millones de Google con la FTC por Gemini y menores de 13 años (mayor sanción COPPA, colegios podrán usar el buscador sin IA); la investigación de Letitia James a Nvidia sobre lo que sabía el consejo de la relación de Jensen Huang con Alice Huang, de Megaspeed, y la caída del 50 por ciento en bolsa desde octubre (casi 3 billones, récord histórico); y las claves HDCP halladas por Xusheng Li con ChatGPT en el firmware de 303 modelos de monitor (Samsung, LG, Asus; grabó Netflix en 4K; LG prepara arreglo). Cierre ligero: el informe anual de Cloudflare, con casi 6 de cada 10 peticiones web de bots y el eclipse del 12 de agosto que bajó el tráfico un 36 por ciento en España y un 47 en Islandia.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 03:46:35 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-17.mp3" length="3559802" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-17.mp3</link>
+      <itunes:duration>222</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-17.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-17.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Miércoles 16 de diciembre: OpenAI presenta Skydive para manejar el Mac con la voz</title>
       <description>Abrió con Skydive, la función de ChatGPT para Mac presentada por OpenAI el lunes 14 que maneja el ordenador por voz con vídeo continuo del escritorio (hasta 17 veces más rápida según OpenAI, Sam Altman la compara con el iPhone, unas 2,7 horas semanales en el modo más rápido del plan de 500 dólares, Pro de España excluido). Siguieron el ciberataque a Nuek, filial de pagos de Indra, la noche del lunes (servicio cortado a parte de sus más de 150 clientes como Getnet del Santander, sin robo de datos detectado) con el desglose de Redsys (397.000 tarjetas nacionales y 103.000 extranjeras, sin buscador, avisa cada banco); el voto del martes de los países de la UE a favor de Tesla Assisted Driving (falta la Comisión en enero, 99 euros al mes en España); la multa de 275 millones de la autoridad francesa de competencia a Meta por el caso de los verificadores de anuncios (Adloox) y la orden de la CMA británica de abrir WhatsApp a agentes rivales como Instinct; e iOS 27.3 con desbloqueo facial para el iPhone Duo (no vale para pagos ni descargas) y nueva app Salud. Cierre ligero: la prueba RoboDeploy-0 de Midcentury con 20 modelos y brazos robóticos (el mejor, GPT-6.2 Astra de OpenAI, 48 por ciento; 11 de 12 modelos de robótica sin ningún acierto).

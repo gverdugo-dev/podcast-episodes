@@ -1,0 +1,17 @@
+Hoy es jueves, 17 de diciembre.
+
+Aena se suma a la lista de empresas españolas atacadas, con datos de clientes robados. Cuatro estados de Estados Unidos llevan a los gigantes de la inteligencia artificial ante un juez. Y Google paga mil millones de dólares por cómo trató a los niños.
+
+La oleada de ciberataques llega a los aeropuertos. Aena detectó el lunes un acceso no autorizado a sus sistemas, y lo contó el miércoles. Los atacantes se llevaron datos de usuarios de las salas VIP y de Aena Parking: nombre, correo, teléfono... y la matrícula del coche. Los vuelos no se han visto afectados. Aún no se sabe cuántas personas lo están. El riesgo ahora son los mensajes falsos que citen una reserva real. Aena avisa: no pedirá contraseñas ni pagos. SEUR, la empresa de paquetería, confirma otro robo de datos de clientes.
+
+Kentucky, Nuevo México, Nuevo Hampshire y Rhode Island demandaron el miércoles a OpenAI, Anthropic, Google, Meta y SpaceX. Piden a un juez federal que frene los modelos de alto riesgo hasta que expertos independientes los declaren seguros. No reclaman dinero. Quieren que las empresas dediquen al menos el diez por ciento de su capacidad de cálculo a la seguridad. Anthropic apoya la supervisión, pero rechaza la demanda.
+
+Mil millones de dólares pagará Google a la Comisión Federal de Comercio de Estados Unidos. Le acusaba de dejar a menores de trece años usar Gemini sin permiso de sus padres. Es la mayor multa de la historia por la ley de privacidad infantil en internet. Y Google rectifica: los colegios podrán usar su buscador sin inteligencia artificial.
+
+Nvidia abre otro frente. La fiscal general de Nueva York, Letitia James, investiga qué sabía el consejo sobre la relación de Jensen Huang con Alice Huang, de Megaspeed, sospechosa de espiar para China. Nvidia vale hoy en bolsa la MITAD que en octubre. Son casi tres billones de dólares menos: la mayor pérdida de valor bursátil de la historia.
+
+El investigador Xusheng Li quería saber si los monitores espían lo que muestran. Con ayuda de ChatGPT encontró otra cosa: claves secretas del sistema anticopia del HDMI, el que protege a Netflix. Estaban en el software público de trescientos tres modelos de monitor, de marcas como Samsung, LG o Asus. Logró grabar Netflix en cuatro K. LG ya prepara un arreglo.
+
+Internet ya es más de las máquinas que de las personas. Según el informe anual de Cloudflare, casi seis de cada diez peticiones a páginas web vienen de bots. Y un dato humano. Durante el eclipse del doce de agosto, el tráfico en España cayó... un treinta y seis por ciento. ¡En Islandia, hasta un cuarenta y siete!
+
+Hasta aquí, tres minutos de tecnología. Que el jueves os trate bien.
