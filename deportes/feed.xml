@@ -7,7 +7,7 @@
     <description>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 03:53:23 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:52:16 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Sports News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Jueves 17 de diciembre: el PSG revalida la Intercontinental y Arnau Ortiz marca cuatro</title>
+      <description>El PSG de Luis Enrique revalida la Copa Intercontinental 2-0 ante el Mamelodi Sundowns en Al Rayyan (Ferran Torres en el 44 y Ndjantou en el 87; 23 títulos del técnico, 14 en París). El Atlético gana 0-5 al Arosa en Copa con cuatro goles de Arnau Ortiz y uno del Cuti Romero, con lesión de Hjulmand, y el Villarreal cae en penaltis ante el Antequera; la Asamblea de la RFEF respalda a Rafael Louzán y aprueba sin votos en contra su salario de unos 405.000 euros pese al segundo sueldo de 140.432 en Novanet, denunciado por Futbolistas ON ante el CSD; el Barça de baloncesto pierde 78-72 en el Buesa ante el Baskonia (18 de Duarte), sexta derrota seguida en Euroliga; en la NBA, 39 puntos de Wembanyama en Cleveland y expulsión de Jokic y Ja Morant en Portland. Cierre: el Real Madrid juega hoy a las 21.00 en Ávila ante el Real Ávila, con sueldos de 800 a 2.000 euros, su capitán Fer Díaz monitor de gimnasio y butacas cedidas por el Madrid.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 03:50:31 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-17.mp3" length="3294816" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-17.mp3</link>
+      <itunes:duration>206</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-17.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-17.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Miércoles 16 de diciembre: el Barça pasa en Zaragoza y Márquez explica su adiós</title>
       <description>El Barça gana 0-3 al Zaragoza en dieciseisavos de Copa entre la niebla (Gabriel Jesus dos de cabeza y Adeyemi, las tres asistencias de Cancelo, expulsado por el gesto de las gafas al árbitro; ultras del Ligallo apedrean el autobús y el Zaragoza pide disculpas). Marc Márquez se despide de Ducati en Bolonia y explica su retirada por cinco meses de visión doble, descarta ser probador y quiere un 2027 tranquilo; el Real Madrid pierde 99-100 con el Bayern en Euroliga (18 de 32 triples, 29 de Maledon, triple final de Campazzo al aro), cuarta derrota en seis jornadas y noveno; el COI propone 47 disciplinas para Brisbane 2032, recomienda 38 y deja en evaluación golf, hípica, hockey y waterpolo, con decisión en abril en Punta Cana; el PSG de Luis Enrique juega hoy la final de la Intercontinental ante el Mamelodi Sundowns. Cierre: el CE Europa, de tercera categoría, elimina 1-0 al Málaga con gol de Khalid, que quiere al Barça en octavos.
