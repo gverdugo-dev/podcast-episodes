@@ -7,7 +7,7 @@
     <description>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 03:45:01 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:44:31 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Jueves 17 de diciembre: el PSOE apunta a Rajoy tras la Kitchen</title>
+      <description>Tras la condena de Fernández Díaz en el caso Kitchen, el PSOE (Rebeca Torró) estudia pedir la imputación de Mariano Rajoy y María Dolores de Cospedal, mientras Rajoy dice respetar el fallo y recuerda que será recurrido; el Parlamento Europeo vota el martes 15 rebajar del 100% al 95% el recorte de emisiones de 2035, lo que permitiría seguir vendiendo coches de combustión, pendiente de pactar con los gobiernos. Cuba indulta a 709 presos por Navidad a petición de León XIV, entre ellos Sulmira Martínez, con Justicia 11J contando unos 850 presos políticos; más de 8.000 personas despiden a Pasqual Maragall en la capilla ardiente del Palau de la Generalitat, con homenaje final el jueves 17 a las diez con Salvador Illa. Cierre: Villamanín vende solo décimos enteros, con tope de cuatro por persona y ya agotados, y Movistar Plus estrena el documental El Gordo de Villamanín.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 03:42:42 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-17.mp3" length="2843002" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-17.mp3</link>
+      <itunes:duration>178</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-17.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-17.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Miércoles 16 de diciembre: doce años de cárcel para Fernández Díaz</title>
       <description>La Audiencia Nacional condena el martes 15 a Jorge Fernández Díaz y Francisco Martínez a 12 años y 3 meses por la operación Kitchen (espionaje a Luis Bárcenas para que sus pruebas no llegaran al caso Gürtel), con 11 años y 11 meses para Villarejo, y Feijóo pide acatar el fallo recurrible. Tras la liberación de más de 300 presos políticos en Venezuela, que el PP atribuye a Feijóo, Delcy Rodríguez le advierte de no poner en riesgo las inversiones españolas y anuncia un acuerdo con Repsol para el miércoles 16; el IPC de noviembre baja al 4% por los carburantes (4,8% sin la rebaja de 20 céntimos), y el concejal del PP de Ribeira Eladio Muñiz es detenido por colaborar con la red de Sito Miñanco en el alijo de 5,6 toneladas, cesado por la alcaldesa María Sampedro y suspendido de militancia. Cierre: La bola negra, de los Javis, iguala el récord con 20 nominaciones a los Goya y entra en cinco shortlists de los Oscar.
