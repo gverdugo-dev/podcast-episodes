@@ -7,7 +7,7 @@
     <description>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 03:52:16 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:23:10 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>El deporte del día contado en tres minutos cada mañana: resultados, fichajes y protagonistas en España y en el mundo. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa deportiva española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Sports News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Sábado 19 de diciembre: el Europa espera al Madrid en la Copa y Endrick quiere irse</title>
+      <description>Sorteo de octavos de la Copa del Rey (5-7 de enero): CE Europa-Real Madrid, con el VAR a estrenar y 60.000 euros para montarlo en el Nou Sardenya; Sporting-Barça en El Molinón, Rayo Majadahonda-Atlético y Antequera-Real Sociedad. Endrick dice tras el 1-3 en Ávila que quiere salir en invierno (261 minutos en diez partidos con Mourinho, asistencia a Espí) y el club no lo contempla; el Barça de Sekulic pierde 97-106 con la Virtus Bolonia de Mumbrú (21 puntos y 9 asistencias de Marcus Carr), séptima derrota seguida en Euroliga, peor racha de su historia; Ducati confirma a Raúl Fernández junto a Pedro Acosta para 2027 y 2028 tras un acuerdo económico no público con Trackhouse; Netflix gana los derechos en EE. UU. de los Mundiales 2030 y 2034, hasta 4.000 millones de dólares. Cierre: Militao regala su camiseta al portero del Real Ávila, Álvaro Cortés, que le paró dos remates.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 04:21:13 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-19.mp3" length="3209970" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-19.mp3</link>
+      <itunes:duration>201</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-19.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/deportes/episodes/2026-12-19.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Jueves 17 de diciembre: el PSG revalida la Intercontinental y Arnau Ortiz marca cuatro</title>
       <description>El PSG de Luis Enrique revalida la Copa Intercontinental 2-0 ante el Mamelodi Sundowns en Al Rayyan (Ferran Torres en el 44 y Ndjantou en el 87; 23 títulos del técnico, 14 en París). El Atlético gana 0-5 al Arosa en Copa con cuatro goles de Arnau Ortiz y uno del Cuti Romero, con lesión de Hjulmand, y el Villarreal cae en penaltis ante el Antequera; la Asamblea de la RFEF respalda a Rafael Louzán y aprueba sin votos en contra su salario de unos 405.000 euros pese al segundo sueldo de 140.432 en Novanet, denunciado por Futbolistas ON ante el CSD; el Barça de baloncesto pierde 78-72 en el Buesa ante el Baskonia (18 de Duarte), sexta derrota seguida en Euroliga; en la NBA, 39 puntos de Wembanyama en Cleveland y expulsión de Jokic y Ja Morant en Portland. Cierre: el Real Madrid juega hoy a las 21.00 en Ávila ante el Real Ávila, con sueldos de 800 a 2.000 euros, su capitán Fer Díaz monitor de gimnasio y butacas cedidas por el Madrid.
