@@ -7,7 +7,7 @@
     <description>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 03:44:31 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:12:55 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Las noticias del día en España y el mundo, contadas en tres minutos cada mañana. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa española: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Sábado 19 de diciembre: la Fiscalía Europea llega a un diputado de Vox</title>
+      <description>La Fiscalía Europea, que ya pidió levantar la inmunidad de Jorge Buxadé, deberá pedir permiso al Congreso para investigar a Alfonso Carreto, diputado electo de Vox por Cádiz y uno de los tres asistentes cuyos correos reclamó la UDEF el jueves 17 en la sede de Bambú (solo se llevó dos); Vox, por boca de Marta Castro, defiende la legalidad y ve desproporcionado el requerimiento. El juez de violencia sobre la mujer de Torrelavega envía el viernes 18 a prisión provisional sin fianza a Óscar Freire por herir a su exmujer y a su acompañante en Santillana del Mar (15 y unos 50 puntos), con condena previa de abril por vejaciones; el Banco de España eleva el paro de 2027 al 10,1% y baja la inflación al 3,1%; el Congreso de EEUU anula por 415-5 y 98-1 el veto de Trump a la ley de archivos Epstein, y Todd Blanche la recurrirá. Cierre: Denis Villeneuve, tras estrenar Dune: Parte 3, promete un James Bond de Robert Pattinson como estrella del rock, no antes de 2028.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 04:10:41 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-19.mp3" length="2852615" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-19.mp3</link>
+      <itunes:duration>178</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-19.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/noticias/episodes/2026-12-19.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Jueves 17 de diciembre: el PSOE apunta a Rajoy tras la Kitchen</title>
       <description>Tras la condena de Fernández Díaz en el caso Kitchen, el PSOE (Rebeca Torró) estudia pedir la imputación de Mariano Rajoy y María Dolores de Cospedal, mientras Rajoy dice respetar el fallo y recuerda que será recurrido; el Parlamento Europeo vota el martes 15 rebajar del 100% al 95% el recorte de emisiones de 2035, lo que permitiría seguir vendiendo coches de combustión, pendiente de pactar con los gobiernos. Cuba indulta a 709 presos por Navidad a petición de León XIV, entre ellos Sulmira Martínez, con Justicia 11J contando unos 850 presos políticos; más de 8.000 personas despiden a Pasqual Maragall en la capilla ardiente del Palau de la Generalitat, con homenaje final el jueves 17 a las diez con Salvador Illa. Cierre: Villamanín vende solo décimos enteros, con tope de cuatro por persona y ya agotados, y Movistar Plus estrena el documental El Gordo de Villamanín.
