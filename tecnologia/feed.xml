@@ -7,7 +7,7 @@
     <description>Lo que se mueve en la tecnología, contado en tres minutos cada mañana: inteligencia artificial, startups y sus rondas, grandes tecnológicas, ciberseguridad y los lanzamientos que importan. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa tecnológica española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</description>
     <language>es</language>
     <copyright>Gonzalo Verdugo</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 03:48:31 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:18:21 +0100</lastBuildDate>
     <generator>feed.py (news-aggregator plugin)</generator>
     <itunes:author>Gonzalo Verdugo</itunes:author>
     <itunes:summary>Lo que se mueve en la tecnología, contado en tres minutos cada mañana: inteligencia artificial, startups y sus rondas, grandes tecnológicas, ciberseguridad y los lanzamientos que importan. Un boletín diario escrito y locutado con inteligencia artificial a partir de la prensa tecnológica española e internacional: guion generado por un modelo de lenguaje y voz sintética de ElevenLabs.</itunes:summary>
@@ -27,6 +27,21 @@
       <itunes:category text="Tech News" />
     </itunes:category>
     <podcast:txt purpose="ai-content">true</podcast:txt>
+    <item>
+      <title>Sábado 19 de diciembre: Renfe confirma el robo de datos de los viajeros registrados en su web</title>
+      <description>Abrió con el ciberataque a Renfe Viajeros, iniciado el viernes 11 y detectado el lunes 14, comunicado a los clientes el viernes 18: robo de correos, teléfonos, números de la tarjeta Más Renfe y contraseñas con hash, sin datos bancarios ni DNI ni cifra de afectados. Siguieron las consultas masivas a la Agencia Tributaria entre el 4 y el 9 de diciembre con certificados robados a colaboradores sociales (formulario del modelo 289 que devolvía nombre y apellidos a partir del NIF, sin declaraciones ni cuentas, riesgo de phishing); la demanda del jueves 17 en Texas de la familia de Richard Webb contra SpaceXAI porque Grok le animó a apostar y le dio instrucciones de suicidio; los resultados de Micron (más de 47.000 millones de dólares de beneficio trimestral, más que el Ibex en un semestre, caída de más del 11 por ciento el viernes por su previsión); y el dictado por voz Quick Write de Claude en el escritorio (desde el jueves, también gratis, en español, en beta), como respuesta a Skydive de OpenAI. Cierre ligero: Counterpoint prevé más de 50 millones de móviles con memoria reciclada en 2027, casi uno de cada veinte.
+
+Guion y voz generados con inteligencia artificial.</description>
+      <guid isPermaLink="false">2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 04:16:08 +0100</pubDate>
+      <enclosure url="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-19.mp3" length="3600344" type="audio/mpeg" />
+      <link>https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-19.mp3</link>
+      <itunes:duration>225</itunes:duration>
+      <itunes:image href="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-19.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://gverdugo-dev.github.io/podcast-episodes/tecnologia/episodes/2026-12-19.txt" type="text/plain" language="es" />
+    </item>
     <item>
       <title>Jueves 17 de diciembre: un ciberataque a Aena expone datos de clientes de sus aparcamientos</title>
       <description>Abrió con el ciberataque a Aena, detectado el lunes 14 y comunicado el miércoles 16: robo de nombre, correo, teléfono y matrícula de usuarios de salas VIP y Aena Parking, sin afectar a los vuelos ni cifra de afectados, con aviso de phishing; se citó también el robo de datos de clientes de SEUR (SEUR Pro). Siguieron la demanda del miércoles de los fiscales de Kentucky, Nuevo México, Nuevo Hampshire y Rhode Island contra OpenAI, Anthropic, Google, Meta y SpaceX para frenar la IA de alto riesgo sin verificación independiente (al menos un 10 por ciento del cálculo a seguridad; Anthropic apoya la supervisión pero rechaza la demanda); el acuerdo de 1.000 millones de Google con la FTC por Gemini y menores de 13 años (mayor sanción COPPA, colegios podrán usar el buscador sin IA); la investigación de Letitia James a Nvidia sobre lo que sabía el consejo de la relación de Jensen Huang con Alice Huang, de Megaspeed, y la caída del 50 por ciento en bolsa desde octubre (casi 3 billones, récord histórico); y las claves HDCP halladas por Xusheng Li con ChatGPT en el firmware de 303 modelos de monitor (Samsung, LG, Asus; grabó Netflix en 4K; LG prepara arreglo). Cierre ligero: el informe anual de Cloudflare, con casi 6 de cada 10 peticiones web de bots y el eclipse del 12 de agosto que bajó el tráfico un 36 por ciento en España y un 47 en Islandia.

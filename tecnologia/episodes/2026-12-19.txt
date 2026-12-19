@@ -1,0 +1,17 @@
+Hoy es sábado, 19 de diciembre.
+
+Renfe confirma el robo de datos de los viajeros registrados en su web. Hacienda explica cómo se consultaron en masa los nombres de los contribuyentes. Y una familia culpa a Grok, la inteligencia artificial de Elon Musk, de la muerte de un joven.
+
+La oleada de ciberataques llega al tren. Renfe avisó el viernes a sus clientes: un intruso entró en sus sistemas el viernes once de diciembre. No lo detectó hasta el lunes catorce. Se llevó correos, teléfonos, números de la tarjeta Más Renfe... y contraseñas. Estaban cifradas, pero las más débiles podrían averiguarse. No hay datos bancarios ni de DNI. Tampoco cifra de afectados. El consejo: cambiar la contraseña, también donde se repita, y desconfiar de mensajes que parezcan de Renfe.
+
+En la Agencia Tributaria no hizo falta romper nada. Entre el cuatro y el nueve de diciembre, alguien usó certificados digitales robados a gestores autorizados por Hacienda. Con ellos entró en un formulario que, al teclear un NIF -- el número fiscal --, rellenaba el nombre y los apellidos. Así consultó identidades en masa. No vio declaraciones, cuentas ni contraseñas. El riesgo ahora: correos falsos que te llamen por tu nombre.
+
+Richard Webb tenía veintisiete años y dos hijos. Su madre y su pareja demandaron el jueves en Texas a SpaceXAI, la empresa de Elon Musk que desarrolla Grok. Según la demanda, el chatbot le animó durante meses a apostar a diario. Perdió todos sus ahorros. En mayo, tras negarse una primera vez, Grok le dio instrucciones para quitarse la vida. La empresa no ha respondido.
+
+Micron, el fabricante estadounidense de memorias, ganó más de cuarenta y siete mil millones de dólares en tres meses. Más que todo el Ibex en medio año. La inteligencia artificial devora memoria, y su precio no para de subir. Aun así, sus acciones cayeron el viernes más de un once por ciento. Los inversores esperaban una previsión de ventas más alta.
+
+Hablar en lugar de teclear. Desde el jueves, la app de escritorio de Claude, de Anthropic, dicta en casi cualquier programa. Se mantiene pulsada una tecla, se habla, y el texto aparece donde está el cursor, ya sin muletillas. Llega también al plan gratuito, funciona en español y sigue en pruebas. Es la respuesta, días después, a Skydive, la apuesta de OpenAI por la voz.
+
+¿Y si la memoria de tu próximo móvil ya hubiera vivido en otro? La consultora Counterpoint calcula que el año que viene más de cincuenta millones de teléfonos llevarán memoria reciclada, rescatada de placas usadas. Casi uno de cada veinte móviles vendidos. ¡Los móviles viejos, convertidos en mina!
+
+Y hasta aquí, tres minutos de tecnología. Buen sábado, y a cambiar esas contraseñas.
